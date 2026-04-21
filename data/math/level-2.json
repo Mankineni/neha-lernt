@@ -1,0 +1,100 @@
+{
+  "level": 2,
+  "subject": "math",
+  "title": "Schriftliche Addition und Subtraktion",
+  "description": "Leicht — größere Zahlen mit Übertrag schriftlich rechnen.",
+  "questions": [
+    {
+      "id": "math-l2-q1",
+      "topic": "Schriftliche Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 345 + 278?",
+      "correctAnswer": "623",
+      "explanation": "Schriftlich untereinander: Einer 5+8=13 (3, Übertrag 1). Zehner 4+7+1=12 (2, Übertrag 1). Hunderter 3+2+1=6. Ergebnis: 623. [English: Column addition with carry.]",
+      "hints": ["Rechne stellenweise mit Übertrag."]
+    },
+    {
+      "id": "math-l2-q2",
+      "topic": "Schriftliche Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 624 − 387?",
+      "correctAnswer": "237",
+      "explanation": "Schriftlich mit Entbündeln. Einer: 14−7=7. Zehner: 11−8=3. Hunderter: 5−3=2. Ergebnis: 237. Probe: 237 + 387 = 624. [English: Column subtraction with borrowing.]",
+      "hints": ["Entbündeln (leihen) bei den Einern beginnen."]
+    },
+    {
+      "id": "math-l2-q3",
+      "topic": "Schriftliche Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 1246 + 3578?",
+      "correctAnswer": "4824",
+      "explanation": "Spaltenweise: 6+8=14 (4, Ü 1), 4+7+1=12 (2, Ü 1), 2+5+1=8, 1+3=4. Ergebnis: 4824. [English: Column addition.]",
+      "hints": ["Von rechts nach links addieren."]
+    },
+    {
+      "id": "math-l2-q4",
+      "topic": "Schriftliche Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 1000 − 456?",
+      "correctAnswer": "544",
+      "explanation": "Tipp: 1000 − 456 = 999 − 455 = 544 (−1 auf beiden Seiten macht das Leihen einfacher). [English: Shift trick: 999-455.]",
+      "hints": ["Trick: 1000−456 = 999−455."]
+    },
+    {
+      "id": "math-l2-q5",
+      "topic": "Schriftliche Addition",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 407 + 293?",
+      "options": ["590", "600", "700", "790"],
+      "correctAnswer": "700",
+      "explanation": "7+3=10 (0, Ü 1), 0+9+1=10 (0, Ü 1), 4+2+1=7. Ergebnis: 700. [English: Sum with carries all the way.]",
+      "hints": ["Beide Enden ergänzen sich zu 700."]
+    },
+    {
+      "id": "math-l2-q6",
+      "topic": "Schriftliche Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 852 − 264?",
+      "correctAnswer": "588",
+      "explanation": "Einer 2−4 → leihen: 12−4=8. Zehner 4(jetzt 3)−6 → leihen: 13−6=7, Hunderter 8(jetzt 7)−2=5. Ergebnis: 588. Probe: 588+264=852. [English: Column subtraction with multiple borrows.]",
+      "hints": ["Mehrfaches Entbündeln nötig."]
+    },
+    {
+      "id": "math-l2-q7",
+      "topic": "Schriftliche Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 2345 + 1879?",
+      "correctAnswer": "4224",
+      "explanation": "5+9=14 (4, Ü 1). 4+7+1=12 (2, Ü 1). 3+8+1=12 (2, Ü 1). 2+1+1=4. Ergebnis: 4224. [English: Column addition.]",
+      "hints": ["Drei Überträge in Folge."]
+    },
+    {
+      "id": "math-l2-q8",
+      "topic": "Überschlagen",
+      "type": "multiple_choice",
+      "question": "Überschlag: 489 + 312 ist ungefähr?",
+      "options": ["500", "700", "800", "1000"],
+      "correctAnswer": "800",
+      "explanation": "Runde auf volle Hunderter: 489 ≈ 500, 312 ≈ 300. 500 + 300 = 800. [English: Round each addend, then add.]",
+      "hints": ["Runde jede Zahl auf Hunderter."]
+    },
+    {
+      "id": "math-l2-q9",
+      "topic": "Schriftliche Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 5006 − 2349?",
+      "correctAnswer": "2657",
+      "explanation": "Mehrfaches Leihen nötig. Ergebnis: 2657. Probe: 2657 + 2349 = 5006. [English: Column subtraction with multiple borrows.]",
+      "hints": ["Gleich mehrfach leihen — immer Probe machen."]
+    },
+    {
+      "id": "math-l2-q10",
+      "topic": "Textaufgabe",
+      "type": "number_input",
+      "question": "Klara hat 750 € auf dem Sparbuch. Sie kauft ein Fahrrad für 385 €. Wie viele Euro bleiben?",
+      "correctAnswer": "365",
+      "explanation": "750 − 385 = 365 €. Schrittweise: 750 − 300 = 450, 450 − 85 = 365. [English: Subtract price from savings.]",
+      "hints": ["Sparguthaben minus Kaufpreis."]
+    }
+  ]
+}

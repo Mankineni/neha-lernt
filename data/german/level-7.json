@@ -1,0 +1,105 @@
+{
+  "level": 7,
+  "subject": "german",
+  "title": "Satzglieder — Subjekt, Prädikat, Objekt",
+  "description": "Schwer — die wichtigsten Satzglieder im deutschen Satz finden.",
+  "questions": [
+    {
+      "id": "german-l7-q1",
+      "topic": "Subjekt",
+      "type": "multiple_choice",
+      "question": "Was ist das Subjekt im Satz 'Der Junge spielt Fußball'?",
+      "options": ["Der Junge", "spielt", "Fußball"],
+      "correctAnswer": "Der Junge",
+      "explanation": "Das Subjekt antwortet auf 'Wer tut etwas?'. Hier: 'Der Junge'. [English: Subject = doer.]",
+      "hints": ["Wer spielt?"]
+    },
+    {
+      "id": "german-l7-q2",
+      "topic": "Prädikat",
+      "type": "multiple_choice",
+      "question": "Was ist das Prädikat im Satz 'Die Maus frisst Käse'?",
+      "options": ["Die Maus", "frisst", "Käse"],
+      "correctAnswer": "frisst",
+      "explanation": "Das Prädikat ist das Verb. Hier: 'frisst'. [English: Verb = predicate.]",
+      "hints": ["Das Verb im Satz."]
+    },
+    {
+      "id": "german-l7-q3",
+      "topic": "Objekt",
+      "type": "multiple_choice",
+      "question": "Was ist das Objekt im Satz 'Die Maus frisst Käse'?",
+      "options": ["Die Maus", "frisst", "Käse"],
+      "correctAnswer": "Käse",
+      "explanation": "Das Akkusativobjekt ('Was frisst sie?'): Käse. [English: 'Käse' is the object.]",
+      "hints": ["Was frisst die Maus?"]
+    },
+    {
+      "id": "german-l7-q4",
+      "topic": "Subjekt finden",
+      "type": "text_input",
+      "question": "Schreibe das Subjekt: 'Die Kinder lachen laut.'",
+      "correctAnswer": "Die Kinder",
+      "explanation": "Wer lacht? → Die Kinder. [English: Subject = 'Die Kinder'.]",
+      "hints": ["Wer lacht?"]
+    },
+    {
+      "id": "german-l7-q5",
+      "topic": "Prädikat finden",
+      "type": "text_input",
+      "question": "Schreibe das Prädikat: 'Paul schreibt einen Brief.'",
+      "correctAnswer": "schreibt",
+      "explanation": "Das Verb ist 'schreibt'. [English: Verb 'schreibt' = writes.]",
+      "hints": ["Das Verb."]
+    },
+    {
+      "id": "german-l7-q6",
+      "topic": "Objekt vorhanden?",
+      "type": "multiple_choice",
+      "question": "Welcher Satz enthält ein Objekt?",
+      "options": ["Er schläft.", "Sie singt.", "Er trinkt Wasser.", "Es regnet."],
+      "correctAnswer": "Er trinkt Wasser.",
+      "explanation": "'Wasser' ist das Objekt: 'Was trinkt er?' → Wasser. [English: 'Wasser' answers 'what'.]",
+      "hints": ["Frage 'was?' nach dem Verb."]
+    },
+    {
+      "id": "german-l7-q7",
+      "topic": "Anzahl Satzglieder",
+      "type": "multiple_choice",
+      "question": "Wie viele Satzglieder hat 'Mama kocht eine Suppe'?",
+      "options": ["2", "3", "4"],
+      "correctAnswer": "3",
+      "explanation": "Subjekt (Mama) + Prädikat (kocht) + Objekt (eine Suppe) = 3 Satzglieder. [English: 3 parts: S + V + O.]",
+      "hints": ["Subjekt, Verb, Objekt."]
+    },
+    {
+      "id": "german-l7-q8",
+      "topic": "Subjekt in Inversion",
+      "type": "multiple_choice",
+      "question": "Was ist das Subjekt? — 'Im Garten spielen die Kinder.'",
+      "options": ["Im Garten", "spielen", "die Kinder"],
+      "correctAnswer": "die Kinder",
+      "explanation": "Das Subjekt ist 'die Kinder', auch wenn es nicht vorne steht. 'Im Garten' ist eine Ortsangabe. [English: Subject = 'die Kinder'.]",
+      "hints": ["Frage 'Wer spielt?'"]
+    },
+    {
+      "id": "german-l7-q9",
+      "topic": "Akkusativobjekt",
+      "type": "text_input",
+      "question": "Finde das Akkusativobjekt: 'Tom schenkt seiner Oma Blumen.'",
+      "correctAnswer": "Blumen",
+      "explanation": "'Was schenkt Tom?' → Blumen → Akkusativobjekt. 'seiner Oma' ist Dativobjekt. [English: 'Blumen' = direct object.]",
+      "hints": ["Frage 'was schenkt er?'"]
+    },
+    {
+      "id": "german-l7-q10",
+      "topic": "Prädikat = Verb",
+      "type": "multiple_choice",
+      "question": "Was ist das Prädikat im Satz?",
+      "options": ["das Subjekt", "das Verb", "das Objekt", "der Artikel"],
+      "correctAnswer": "das Verb",
+      "explanation": "Das Prädikat ist das Verb im Satz. [English: Predicate = verb.]",
+      "hints": ["Handlung = Verb = Prädikat."]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "level": 2,
+  "subject": "german",
+  "title": "Präsens — die Gegenwart",
+  "description": "Leicht — Verben in der Gegenwart richtig konjugieren.",
+  "questions": [
+    {
+      "id": "german-l2-q1",
+      "topic": "Präsens ich",
+      "type": "text_input",
+      "question": "Konjugiere 'laufen' im Präsens für 'ich': 'Ich ___.'",
+      "correctAnswer": "laufe",
+      "explanation": "1. Person Singular: Stamm + '-e'. ich laufe. [English: ich laufe = I run.]",
+      "hints": ["Endung -e."]
+    },
+    {
+      "id": "german-l2-q2",
+      "topic": "Präsens du",
+      "type": "text_input",
+      "question": "Konjugiere 'spielen' im Präsens für 'du': 'Du ___.'",
+      "correctAnswer": "spielst",
+      "explanation": "2. Person Singular: Stamm + '-st'. du spielst. [English: du spielst = you play.]",
+      "hints": ["Endung -st."]
+    },
+    {
+      "id": "german-l2-q3",
+      "topic": "Präsens unregelmäßig",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'schlafen' für 'er': 'Er ___.'",
+      "options": ["schlafe", "schlafst", "schläft", "schlaft"],
+      "correctAnswer": "schläft",
+      "explanation": "'schlafen' bekommt Umlaut: er schläft. [English: er schläft = he sleeps.]",
+      "hints": ["Mit Umlaut."]
+    },
+    {
+      "id": "german-l2-q4",
+      "topic": "Präsens wir",
+      "type": "text_input",
+      "question": "Konjugiere 'lesen' im Präsens für 'wir': 'Wir ___.'",
+      "correctAnswer": "lesen",
+      "explanation": "1. Person Plural: wie die Grundform. wir lesen. [English: wir lesen = we read.]",
+      "hints": ["Wie der Infinitiv."]
+    },
+    {
+      "id": "german-l2-q5",
+      "topic": "Präsens ihr",
+      "type": "text_input",
+      "question": "Konjugiere 'kommen' im Präsens für 'ihr': 'Ihr ___.'",
+      "correctAnswer": "kommt",
+      "explanation": "2. Person Plural: Stamm + '-t'. ihr kommt. [English: ihr kommt = you (plural) come.]",
+      "hints": ["Endung -t."]
+    },
+    {
+      "id": "german-l2-q6",
+      "topic": "Präsens sie (Plural)",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'gehen' für 'sie' (mehrere): 'Sie ___ nach Hause.'",
+      "options": ["gehe", "gehst", "geht", "gehen"],
+      "correctAnswer": "gehen",
+      "explanation": "3. Person Plural: wie die Grundform. sie gehen. [English: sie gehen = they go.]",
+      "hints": ["Bei sie (Plural) und wir: wie Infinitiv."]
+    },
+    {
+      "id": "german-l2-q7",
+      "topic": "Verb sein",
+      "type": "text_input",
+      "question": "Konjugiere 'sein' im Präsens für 'ich': 'Ich ___ hungrig.'",
+      "correctAnswer": "bin",
+      "explanation": "'sein' ist unregelmäßig: ich bin, du bist, er ist. [English: 'sein' irregular: ich bin = I am.]",
+      "hints": ["'sein' ist unregelmäßig."]
+    },
+    {
+      "id": "german-l2-q8",
+      "topic": "Verb haben",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'haben' für 'er': 'Er ___ ein Buch.'",
+      "options": ["habe", "hast", "hat", "haben"],
+      "correctAnswer": "hat",
+      "explanation": "'haben' ist unregelmäßig: ich habe, du hast, er hat. [English: er hat = he has.]",
+      "hints": ["'haben' ist unregelmäßig."]
+    },
+    {
+      "id": "german-l2-q9",
+      "topic": "Präsens mit Umlaut",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'fahren' für 'du': 'Du ___ schnell.'",
+      "options": ["fahre", "fährst", "fahrst", "fahrt"],
+      "correctAnswer": "fährst",
+      "explanation": "'fahren' bekommt bei 'du' und 'er' einen Umlaut: du fährst, er fährt. [English: fahren adds umlaut.]",
+      "hints": ["Mit Umlaut und Endung -st."]
+    },
+    {
+      "id": "german-l2-q10",
+      "topic": "Präsens wir",
+      "type": "text_input",
+      "question": "Konjugiere 'spielen' für 'wir': 'Wir ___ Fußball.'",
+      "correctAnswer": "spielen",
+      "explanation": "1. Person Plural: wir spielen. [English: wir spielen = we play.]",
+      "hints": ["Wie die Grundform."]
+    }
+  ]
+}

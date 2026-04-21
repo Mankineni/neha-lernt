@@ -1,0 +1,109 @@
+{
+  "level": 4,
+  "subject": "german",
+  "title": "Perfekt — Vergangenheit mit haben oder sein",
+  "description": "Mittel — Perfekt bilden mit Hilfsverb und Partizip II.",
+  "questions": [
+    {
+      "id": "german-l4-q1",
+      "topic": "Hilfsverb haben",
+      "type": "multiple_choice",
+      "question": "Welches Hilfsverb braucht 'spielen' im Perfekt?",
+      "options": ["haben", "sein", "werden"],
+      "correctAnswer": "haben",
+      "explanation": "Die meisten Verben bilden Perfekt mit 'haben': ich habe gespielt. [English: Most verbs use 'haben' + past participle.]",
+      "hints": ["Die meisten Verben nehmen haben."]
+    },
+    {
+      "id": "german-l4-q2",
+      "topic": "Hilfsverb sein",
+      "type": "multiple_choice",
+      "question": "Welches Hilfsverb braucht 'laufen' im Perfekt?",
+      "options": ["haben", "sein", "werden"],
+      "correctAnswer": "sein",
+      "explanation": "Bewegungsverben nehmen 'sein': ich bin gelaufen. [English: Motion verbs use 'sein'.]",
+      "hints": ["Bewegung → sein."]
+    },
+    {
+      "id": "german-l4-q3",
+      "topic": "Partizip II regelmäßig",
+      "type": "text_input",
+      "question": "Wie lautet das Partizip II von 'spielen'?",
+      "correctAnswer": "gespielt",
+      "explanation": "Regelmäßig: ge- + Stamm + -t = gespielt. [English: Regular past participle.]",
+      "hints": ["ge- vorn, -t hinten."]
+    },
+    {
+      "id": "german-l4-q4",
+      "topic": "Partizip II regelmäßig",
+      "type": "text_input",
+      "question": "Wie lautet das Partizip II von 'machen'?",
+      "correctAnswer": "gemacht",
+      "explanation": "Regelmäßig: machen → gemacht. [English: machen → gemacht.]",
+      "hints": ["ge- + Stamm + -t."]
+    },
+    {
+      "id": "german-l4-q5",
+      "topic": "Perfekt bilden",
+      "type": "multiple_choice",
+      "question": "Ergänze: 'Ich ___ einen Brief geschrieben.'",
+      "options": ["habe", "bin", "hatte", "werden"],
+      "correctAnswer": "habe",
+      "explanation": "Perfekt mit 'haben': ich habe geschrieben. [English: ich habe + past participle.]",
+      "hints": ["'schreiben' nimmt haben."]
+    },
+    {
+      "id": "german-l4-q6",
+      "topic": "Perfekt mit sein",
+      "type": "multiple_choice",
+      "question": "Ergänze: 'Er ___ nach Hause gegangen.'",
+      "options": ["habe", "hat", "ist", "war"],
+      "correctAnswer": "ist",
+      "explanation": "'gehen' ist Bewegungsverb → sein. Er ist gegangen. [English: gehen = motion → sein.]",
+      "hints": ["Bewegung = sein."]
+    },
+    {
+      "id": "german-l4-q7",
+      "topic": "Partizip II unregelmäßig",
+      "type": "text_input",
+      "question": "Wie lautet das Partizip II von 'lesen'?",
+      "correctAnswer": "gelesen",
+      "explanation": "Unregelmäßig: lesen → gelesen. [English: Irregular past participle.]",
+      "hints": ["Endet auf -en statt -t."]
+    },
+    {
+      "id": "german-l4-q8",
+      "topic": "Perfekt erkennen",
+      "type": "multiple_choice",
+      "question": "Welcher Satz steht im Perfekt?",
+      "options": [
+        "Ich spiele Fußball.",
+        "Ich spielte Fußball.",
+        "Ich habe Fußball gespielt.",
+        "Ich werde Fußball spielen."
+      ],
+      "correctAnswer": "Ich habe Fußball gespielt.",
+      "explanation": "Perfekt = Hilfsverb (haben/sein) + Partizip II. [English: habe + gespielt = perfect tense.]",
+      "hints": ["habe/bin + Partizip II."]
+    },
+    {
+      "id": "german-l4-q9",
+      "topic": "Hilfsverb",
+      "type": "multiple_choice",
+      "question": "Welches Hilfsverb braucht 'fallen' im Perfekt?",
+      "options": ["haben", "sein"],
+      "correctAnswer": "sein",
+      "explanation": "'fallen' ist ein Bewegungs-/Zustandsverb → sein. 'Er ist gefallen.' [English: fallen uses sein.]",
+      "hints": ["Fallen = Bewegung."]
+    },
+    {
+      "id": "german-l4-q10",
+      "topic": "Partizip II unregelmäßig",
+      "type": "text_input",
+      "question": "Wie lautet das Partizip II von 'gehen'?",
+      "correctAnswer": "gegangen",
+      "explanation": "Unregelmäßig: gehen → gegangen. [English: gehen → gegangen.]",
+      "hints": ["Beginnt mit ge-, endet auf -en."]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "level": 3,
+  "subject": "german",
+  "title": "Präteritum — die einfache Vergangenheit",
+  "description": "Mittel — Verben in der einfachen Vergangenheit (Präteritum) bilden.",
+  "questions": [
+    {
+      "id": "german-l3-q1",
+      "topic": "Präteritum regelmäßig",
+      "type": "text_input",
+      "question": "Konjugiere 'lernen' im Präteritum für 'ich': 'Ich ___ viel.'",
+      "correctAnswer": "lernte",
+      "explanation": "Regelmäßig: Stamm + '-te'. ich lernte. [English: Regular past: lernte = learned.]",
+      "hints": ["Stamm + -te."]
+    },
+    {
+      "id": "german-l3-q2",
+      "topic": "Präteritum regelmäßig",
+      "type": "text_input",
+      "question": "Konjugiere 'spielen' im Präteritum für 'er': 'Er ___ Fußball.'",
+      "correctAnswer": "spielte",
+      "explanation": "Regelmäßig: spielen → spielte. [English: Regular: spielte = played.]",
+      "hints": ["Endung -te."]
+    },
+    {
+      "id": "german-l3-q3",
+      "topic": "Präteritum unregelmäßig",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'gehen' im Präteritum für 'wir': 'Wir ___ zur Schule.'",
+      "options": ["gehten", "gingen", "gehen", "gehnen"],
+      "correctAnswer": "gingen",
+      "explanation": "'gehen' ist unregelmäßig: wir gingen. [English: gehen → gingen.]",
+      "hints": ["'gehen' ist unregelmäßig."]
+    },
+    {
+      "id": "german-l3-q4",
+      "topic": "Zeitform erkennen",
+      "type": "multiple_choice",
+      "question": "Welche Form ist Präteritum?",
+      "options": ["spielt", "spielte", "gespielt", "spielen"],
+      "correctAnswer": "spielte",
+      "explanation": "'spielte' ist die einfache Vergangenheit (Präteritum). [English: spielte = past simple.]",
+      "hints": ["Vergangenheit ohne Hilfsverb."]
+    },
+    {
+      "id": "german-l3-q5",
+      "topic": "Präteritum sein",
+      "type": "text_input",
+      "question": "Konjugiere 'sein' im Präteritum für 'ich': 'Ich ___ gestern krank.'",
+      "correctAnswer": "war",
+      "explanation": "'sein' ist unregelmäßig: ich war. [English: ich war = I was.]",
+      "hints": ["Drei Buchstaben, beginnt mit W."]
+    },
+    {
+      "id": "german-l3-q6",
+      "topic": "Präteritum haben",
+      "type": "text_input",
+      "question": "Konjugiere 'haben' im Präteritum für 'er': 'Er ___ einen Hund.'",
+      "correctAnswer": "hatte",
+      "explanation": "'haben' → ich hatte, du hattest, er hatte. [English: er hatte = he had.]",
+      "hints": ["Doppel-t."]
+    },
+    {
+      "id": "german-l3-q7",
+      "topic": "Präteritum Plural",
+      "type": "multiple_choice",
+      "question": "Konjugiere 'haben' im Präteritum für 'sie' (mehrere): 'Sie ___ eine Katze.'",
+      "options": ["haben", "hatten", "hattet", "hat"],
+      "correctAnswer": "hatten",
+      "explanation": "3. Person Plural Präteritum: hatten. [English: sie hatten = they had.]",
+      "hints": ["Plural endet auf -en."]
+    },
+    {
+      "id": "german-l3-q8",
+      "topic": "Präteritum unregelmäßig",
+      "type": "text_input",
+      "question": "Konjugiere 'kommen' im Präteritum für 'ich': 'Ich ___ spät nach Hause.'",
+      "correctAnswer": "kam",
+      "explanation": "'kommen' ist unregelmäßig: ich kam. [English: ich kam = I came.]",
+      "hints": ["Kurze Form, ohne Endung."]
+    },
+    {
+      "id": "german-l3-q9",
+      "topic": "Zeitform erkennen",
+      "type": "multiple_choice",
+      "question": "In welcher Zeitform steht der Satz 'Er lief schnell'?",
+      "options": ["Präsens", "Präteritum", "Perfekt", "Futur"],
+      "correctAnswer": "Präteritum",
+      "explanation": "'lief' ist die Präteritum-Form von 'laufen'. [English: Past simple of laufen.]",
+      "hints": ["Einfache Vergangenheit."]
+    },
+    {
+      "id": "german-l3-q10",
+      "topic": "Präteritum unregelmäßig",
+      "type": "text_input",
+      "question": "Konjugiere 'sehen' im Präteritum für 'du': 'Du ___ die Sonne.'",
+      "correctAnswer": "sahst",
+      "explanation": "'sehen' → ich sah, du sahst, er sah. Starkes Verb. [English: du sahst = you saw.]",
+      "hints": ["Stamm 'sah-' + Endung -st."]
+    }
+  ]
+}

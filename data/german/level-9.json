@@ -1,0 +1,112 @@
+{
+  "level": 9,
+  "subject": "german",
+  "title": "Rechtschreibung — das/dass, s/ss/ß, Zeichensetzung",
+  "description": "Experte — knifflige Rechtschreibregeln und Komma-Grundlagen.",
+  "questions": [
+    {
+      "id": "german-l9-q1",
+      "topic": "dass als Konjunktion",
+      "type": "multiple_choice",
+      "question": "'das' oder 'dass'? — 'Ich weiß, ___ du kommst.'",
+      "options": ["das", "dass"],
+      "correctAnswer": "dass",
+      "explanation": "'dass' leitet einen Nebensatz ein. Probe: Kann man es durch 'welches' ersetzen? Nein → dass. [English: Conjunction 'dass'.]",
+      "hints": ["Probe: welches? Nein → dass."]
+    },
+    {
+      "id": "german-l9-q2",
+      "topic": "das als Artikel",
+      "type": "multiple_choice",
+      "question": "'das' oder 'dass'? — '___ Auto ist rot.'",
+      "options": ["Das", "Dass"],
+      "correctAnswer": "Das",
+      "explanation": "'Das' ist hier der Artikel. Probe: 'Dieses Auto ist rot' funktioniert → das. [English: Article — replaceable with 'dieses'.]",
+      "hints": ["Statt 'das' passt 'dieses'."]
+    },
+    {
+      "id": "german-l9-q3",
+      "topic": "ss nach kurzem Vokal",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig? — 'der Flu___'",
+      "options": ["ss", "ß"],
+      "correctAnswer": "ss",
+      "explanation": "Nach kurzem Vokal steht ss. 'u' in Fluss ist kurz → ss. [English: Short vowel → ss.]",
+      "hints": ["Kurzer Vokal → ss."]
+    },
+    {
+      "id": "german-l9-q4",
+      "topic": "ß nach langem Vokal",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig? — 'die Stra___e'",
+      "options": ["ss", "ß"],
+      "correctAnswer": "ß",
+      "explanation": "Nach langem Vokal steht ß. 'a' in Straße ist lang → ß. [English: Long vowel → ß.]",
+      "hints": ["Langer Vokal → ß."]
+    },
+    {
+      "id": "german-l9-q5",
+      "topic": "das als Relativpronomen",
+      "type": "multiple_choice",
+      "question": "'das' oder 'dass'? — 'Der Hund, ___ bellt, ist groß.'",
+      "options": ["das", "dass"],
+      "correctAnswer": "das",
+      "explanation": "Hier ist 'das' ein Relativpronomen. Probe: 'welcher bellt' geht → das. [English: Relative pronoun.]",
+      "hints": ["'welcher' passt statt des Wortes."]
+    },
+    {
+      "id": "german-l9-q6",
+      "topic": "Komma bei Aufzählung",
+      "type": "multiple_choice",
+      "question": "Welcher Satz braucht ein Komma?",
+      "options": [
+        "Ich gehe heute.",
+        "Er ist groß und stark.",
+        "Wir essen Äpfel Birnen und Bananen."
+      ],
+      "correctAnswer": "Wir essen Äpfel Birnen und Bananen.",
+      "explanation": "Bei Aufzählung Komma zwischen Elementen: Äpfel, Birnen und Bananen. [English: Commas in lists.]",
+      "hints": ["Aufzählung braucht Kommas."]
+    },
+    {
+      "id": "german-l9-q7",
+      "topic": "Doppel-s",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig? — 'die Nu___'",
+      "options": ["ss", "ß"],
+      "correctAnswer": "ss",
+      "explanation": "Kurzes 'u' in 'Nuss' → ss. [English: Short u → ss.]",
+      "hints": ["u ist kurz."]
+    },
+    {
+      "id": "german-l9-q8",
+      "topic": "Artikel",
+      "type": "multiple_choice",
+      "question": "'das' oder 'dass'? — '___ Wetter ist schön.'",
+      "options": ["Das", "Dass"],
+      "correctAnswer": "Das",
+      "explanation": "'Das' ist Artikel vor einem Nomen (Wetter). [English: Article before noun.]",
+      "hints": ["Vor einem Nomen steht ein Artikel."]
+    },
+    {
+      "id": "german-l9-q9",
+      "topic": "Satzzeichen",
+      "type": "multiple_choice",
+      "question": "Wie endet ein Fragesatz?",
+      "options": [".", "?", "!", ","],
+      "correctAnswer": "?",
+      "explanation": "Fragesätze enden immer mit einem Fragezeichen. [English: Question mark for questions.]",
+      "hints": ["Fragen enden mit …?"]
+    },
+    {
+      "id": "german-l9-q10",
+      "topic": "Kommas zählen",
+      "type": "multiple_choice",
+      "question": "Wie viele Kommas braucht der Satz: 'Ich kaufe Obst Gemüse und Brot.'?",
+      "options": ["0", "1", "2", "3"],
+      "correctAnswer": "1",
+      "explanation": "Nur eins zwischen 'Obst' und 'Gemüse': 'Obst, Gemüse und Brot'. Vor 'und' steht bei einer Aufzählung KEIN Komma. [English: Commas between items; none before final 'und'.]",
+      "hints": ["Vor 'und' kein Komma in der Aufzählung."]
+    }
+  ]
+}

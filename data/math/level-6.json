@@ -1,0 +1,102 @@
+{
+  "level": 6,
+  "subject": "math",
+  "title": "Sachrechnen — Geld und Zeit",
+  "description": "Fortgeschritten — Alltagsaufgaben mit Geld und Zeit sicher lösen.",
+  "questions": [
+    {
+      "id": "math-l6-q1",
+      "topic": "Geld",
+      "type": "number_input",
+      "question": "Ein Kino-Ticket kostet 8 €. Eine Familie mit 4 Personen geht ins Kino. Wie viel zahlen sie zusammen?",
+      "correctAnswer": "32",
+      "explanation": "4 · 8 € = 32 €. [English: 4 tickets × 8 € each.]",
+      "hints": ["Personenzahl mal Preis."]
+    },
+    {
+      "id": "math-l6-q2",
+      "topic": "Zeit",
+      "type": "multiple_choice",
+      "question": "Ein Schulbus fährt um 7:45 Uhr ab und kommt um 8:20 Uhr an. Wie lange war die Fahrt?",
+      "options": ["25 min", "35 min", "45 min", "55 min"],
+      "correctAnswer": "35 min",
+      "explanation": "Von 7:45 bis 8:00 sind 15 min. Von 8:00 bis 8:20 sind 20 min. Zusammen: 35 min. [English: 7:45→8:00 = 15, plus 20 = 35.]",
+      "hints": ["Erst bis zur vollen Stunde rechnen."]
+    },
+    {
+      "id": "math-l6-q3",
+      "topic": "Geld mit Dezimalzahlen",
+      "type": "multiple_choice",
+      "question": "Eine Packung Reis kostet 2,50 €. Mia kauft 3 Packungen. Wie viel zahlt sie?",
+      "options": ["6 €", "6,50 €", "7,50 €", "8 €"],
+      "correctAnswer": "7,50 €",
+      "explanation": "3 · 2,50 = 7,50 €. Tipp: 3 · 2 = 6 und 3 · 0,50 = 1,50. 6 + 1,50 = 7,50. [English: 3 × 2.50 = 7.50.]",
+      "hints": ["Zerlege 2,50 in 2 und 0,50."]
+    },
+    {
+      "id": "math-l6-q4",
+      "topic": "Rückgeld",
+      "type": "number_input",
+      "question": "Paul bezahlt ein Buch mit einem 20-€-Schein und bekommt 6 € zurück. Wie viele Euro hat das Buch gekostet?",
+      "correctAnswer": "14",
+      "explanation": "20 − 6 = 14 €. Das Buch hat 14 € gekostet. [English: Payment − change = price.]",
+      "hints": ["Bezahlt minus zurück."]
+    },
+    {
+      "id": "math-l6-q5",
+      "topic": "Zeit",
+      "type": "number_input",
+      "question": "Ein Tag hat 24 Stunden. Wie viele Stunden sind in einer ganzen Woche?",
+      "correctAnswer": "168",
+      "explanation": "7 Tage · 24 h = 168 Stunden. [English: 7 days × 24 hours = 168.]",
+      "hints": ["7 · 24."]
+    },
+    {
+      "id": "math-l6-q6",
+      "topic": "Zeit",
+      "type": "number_input",
+      "question": "Eine Schulstunde dauert 45 Minuten. Wie viele Minuten sind 4 Schulstunden?",
+      "correctAnswer": "180",
+      "explanation": "4 · 45 = 180 Minuten. Das sind 3 Stunden. [English: 4 × 45 = 180 min.]",
+      "hints": ["Anzahl Stunden mal Dauer."]
+    },
+    {
+      "id": "math-l6-q7",
+      "topic": "Einkauf",
+      "type": "multiple_choice",
+      "question": "Im Supermarkt: 3 Brötchen zu je 40 Cent, 1 Käse für 4,20 €, 1 Milch für 1 €. Wie viel zahlt sie gesamt?",
+      "options": ["5,60 €", "6 €", "6,40 €", "7 €"],
+      "correctAnswer": "6,40 €",
+      "explanation": "Brötchen: 3 · 0,40 = 1,20 €. Alles zusammen: 1,20 + 4,20 + 1,00 = 6,40 €. [English: Add each item.]",
+      "hints": ["Erst die Brötchen zusammenrechnen."]
+    },
+    {
+      "id": "math-l6-q8",
+      "topic": "Sparen",
+      "type": "number_input",
+      "question": "Anna spart jeden Monat 15 €. Wie viel Euro hat sie nach einem ganzen Jahr gespart?",
+      "correctAnswer": "180",
+      "explanation": "12 Monate · 15 € = 180 €. [English: Monthly × 12 months.]",
+      "hints": ["Ein Jahr hat 12 Monate."]
+    },
+    {
+      "id": "math-l6-q9",
+      "topic": "Zeit",
+      "type": "multiple_choice",
+      "question": "Ein Film dauert 2 Stunden 10 Minuten und beginnt um 14:30 Uhr. Wann endet er?",
+      "options": ["16:30", "16:40", "17:00", "17:30"],
+      "correctAnswer": "16:40",
+      "explanation": "14:30 + 2 h = 16:30. Dann + 10 min = 16:40. [English: Add hours first, then minutes.]",
+      "hints": ["Zuerst die Stunden dazuzählen."]
+    },
+    {
+      "id": "math-l6-q10",
+      "topic": "Gewicht/Anzahl",
+      "type": "number_input",
+      "question": "Eine Tafel Schokolade wiegt 100 g. Wie viele Tafeln hat man zusammen bei 1 kg?",
+      "correctAnswer": "10",
+      "explanation": "1 kg = 1000 g. 1000 : 100 = 10 Tafeln. [English: 1 kg = 1000 g, divide.]",
+      "hints": ["Erst kg in g umrechnen."]
+    }
+  ]
+}

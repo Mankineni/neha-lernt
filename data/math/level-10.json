@@ -1,0 +1,103 @@
+{
+  "level": 10,
+  "subject": "math",
+  "title": "Vorschau Klasse 5 — Brüche und große Zahlen",
+  "description": "Experte — einfache Brüche und der Zahlenraum über 10 000.",
+  "questions": [
+    {
+      "id": "math-l10-q1",
+      "topic": "Brüche vergleichen",
+      "type": "multiple_choice",
+      "question": "Welcher Bruch ist größer: 1/2 oder 1/4?",
+      "options": ["1/2", "1/4", "Beide gleich"],
+      "correctAnswer": "1/2",
+      "explanation": "Bei 1/2 teilst du einen Kuchen in 2 Stücke, bei 1/4 in 4 Stücke. Je weniger Stücke, desto größer. Also 1/2 > 1/4. [English: Fewer pieces = bigger slice.]",
+      "hints": ["Stelle dir zwei Kuchen vor."]
+    },
+    {
+      "id": "math-l10-q2",
+      "topic": "Gleichwertige Brüche",
+      "type": "multiple_choice",
+      "question": "Welcher Bruch ist gleich 1/2?",
+      "options": ["2/4", "1/3", "3/5", "2/3"],
+      "correctAnswer": "2/4",
+      "explanation": "Zähler und Nenner mit derselben Zahl multiplizieren: 1/2 = (1·2)/(2·2) = 2/4. [English: Equivalent fractions: 1/2 = 2/4.]",
+      "hints": ["Mit 2 erweitern."]
+    },
+    {
+      "id": "math-l10-q3",
+      "topic": "Bruchteil berechnen",
+      "type": "number_input",
+      "question": "Wie viel ist 1/4 von 20?",
+      "correctAnswer": "5",
+      "explanation": "Teile 20 durch den Nenner: 20 : 4 = 5. [English: 1/4 of 20 = 5.]",
+      "hints": ["Durch 4 teilen."]
+    },
+    {
+      "id": "math-l10-q4",
+      "topic": "Bruch als Dezimalzahl",
+      "type": "multiple_choice",
+      "question": "Schreibe 3/4 als Dezimalzahl.",
+      "options": ["0,25", "0,50", "0,75", "1,25"],
+      "correctAnswer": "0,75",
+      "explanation": "1/4 = 0,25. Also 3/4 = 3 · 0,25 = 0,75. [English: 3/4 = 0.75.]",
+      "hints": ["Ein Viertel entspricht 0,25."]
+    },
+    {
+      "id": "math-l10-q5",
+      "topic": "Große Zahlen — Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 100 000 − 50 000?",
+      "correctAnswer": "50000",
+      "explanation": "Einfach: 100 − 50 = 50 (in Tausendern). Also 50 000. [English: Subtract in thousands.]",
+      "hints": ["Denke in Tausendern."]
+    },
+    {
+      "id": "math-l10-q6",
+      "topic": "Große Zahlen",
+      "type": "multiple_choice",
+      "question": "Wie viele Nullen hat eine Million (1 000 000)?",
+      "options": ["4", "5", "6", "7"],
+      "correctAnswer": "6",
+      "explanation": "1 000 000 hat sechs Nullen. Eine Million. [English: One million has 6 zeros.]",
+      "hints": ["Sechs Nullen."]
+    },
+    {
+      "id": "math-l10-q7",
+      "topic": "Große Zahlen — Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 5 000 + 12 500?",
+      "correctAnswer": "17500",
+      "explanation": "Stellenweise addieren: 5000 + 12500 = 17 500. [English: Column addition.]",
+      "hints": ["Kommas untereinander setzen."]
+    },
+    {
+      "id": "math-l10-q8",
+      "topic": "Brüche addieren",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 1/2 + 1/4?",
+      "options": ["2/6", "3/4", "1/6", "2/4"],
+      "correctAnswer": "3/4",
+      "explanation": "1/2 = 2/4. Dann 2/4 + 1/4 = 3/4. [English: Common denominator.]",
+      "hints": ["Erst gleichnamig machen."]
+    },
+    {
+      "id": "math-l10-q9",
+      "topic": "Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 125 · 8?",
+      "correctAnswer": "1000",
+      "explanation": "Tipp: 125 · 8 = 125 · 2 · 4 = 250 · 4 = 1000. [English: 125 × 8 = 1000.]",
+      "hints": ["Erst mal 2, dann mal 4."]
+    },
+    {
+      "id": "math-l10-q10",
+      "topic": "Bruchteil",
+      "type": "number_input",
+      "question": "Wie viele Monate sind ein halbes Jahr?",
+      "correctAnswer": "6",
+      "explanation": "1 Jahr = 12 Monate. Die Hälfte sind 6 Monate. [English: Half a year = 6 months.]",
+      "hints": ["12 geteilt durch 2."]
+    }
+  ]
+}

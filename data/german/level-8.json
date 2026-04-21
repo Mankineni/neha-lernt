@@ -1,0 +1,104 @@
+{
+  "level": 8,
+  "subject": "german",
+  "title": "Wortfamilien und Wortbildung",
+  "description": "Schwer — gleicher Wortstamm, zusammengesetzte Wörter, Vor- und Nachsilben.",
+  "questions": [
+    {
+      "id": "german-l8-q1",
+      "topic": "Wortfamilie",
+      "type": "multiple_choice",
+      "question": "Welches Wort gehört zur Wortfamilie von 'spielen'?",
+      "options": ["lesen", "Spielzeug", "rennen", "Haus"],
+      "correctAnswer": "Spielzeug",
+      "explanation": "'Spielzeug' enthält den Wortstamm 'spiel'. [English: Same root 'spiel'.]",
+      "hints": ["Gemeinsamer Wortstamm."]
+    },
+    {
+      "id": "german-l8-q2",
+      "topic": "Kompositum bilden",
+      "type": "text_input",
+      "question": "Bilde ein zusammengesetztes Wort aus 'Haus' und 'Tür'. Schreibe das Wort:",
+      "correctAnswer": "Haustür",
+      "explanation": "Zwei Nomen werden einfach zusammen geschrieben: Haustür. [English: Compound noun.]",
+      "hints": ["Ohne Leerzeichen."]
+    },
+    {
+      "id": "german-l8-q3",
+      "topic": "Wortstamm",
+      "type": "text_input",
+      "question": "Welcher Wortstamm steckt in 'fahren', 'Fahrt' und 'Fahrrad'?",
+      "correctAnswer": "fahr",
+      "explanation": "Alle drei Wörter haben den Stamm 'fahr'. [English: Same root 'fahr'.]",
+      "hints": ["Drei Buchstaben."]
+    },
+    {
+      "id": "german-l8-q4",
+      "topic": "Kompositum",
+      "type": "multiple_choice",
+      "question": "Was ist 'Schulbuch' sprachlich gesehen?",
+      "options": ["ein Verb", "ein Adjektiv", "ein zusammengesetztes Nomen (Kompositum)", "eine Konjunktion"],
+      "correctAnswer": "ein zusammengesetztes Nomen (Kompositum)",
+      "explanation": "Schulbuch = Schule + Buch. Ein Kompositum aus zwei Nomen. [English: Compound noun.]",
+      "hints": ["Zusammengesetzt aus zwei Nomen."]
+    },
+    {
+      "id": "german-l8-q5",
+      "topic": "Wortfamilie schreib",
+      "type": "multiple_choice",
+      "question": "Welches Wort gehört zur Familie 'schreib'?",
+      "options": ["malen", "Schreibtisch", "lesen", "Bleistift"],
+      "correctAnswer": "Schreibtisch",
+      "explanation": "Schreibtisch enthält den Stamm 'schreib'. [English: Contains root 'schreib'.]",
+      "hints": ["Gemeinsamer Wortstamm suchen."]
+    },
+    {
+      "id": "german-l8-q6",
+      "topic": "Kompositum bilden",
+      "type": "text_input",
+      "question": "Bilde ein Wort aus 'Zahn' und 'Bürste'. Schreibe das Wort:",
+      "correctAnswer": "Zahnbürste",
+      "explanation": "Kompositum: Zahnbürste. [English: Zahn + Bürste = toothbrush.]",
+      "hints": ["Zusammen ohne Leerzeichen."]
+    },
+    {
+      "id": "german-l8-q7",
+      "topic": "Wortstamm verschiedene Wortarten",
+      "type": "multiple_choice",
+      "question": "Welches Nomen passt zum Verb 'laufen'?",
+      "options": ["Haus", "Läufer", "Stuhl", "Wasser"],
+      "correctAnswer": "Läufer",
+      "explanation": "Läufer ist jemand, der läuft. Gleicher Wortstamm 'lauf'. [English: 'Läufer' = runner.]",
+      "hints": ["Wer läuft, ist ein …?"]
+    },
+    {
+      "id": "german-l8-q8",
+      "topic": "Vorsilbe un-",
+      "type": "multiple_choice",
+      "question": "Was bedeutet die Vorsilbe 'un-' in 'unfreundlich'?",
+      "options": ["noch freundlicher", "nicht freundlich", "sehr freundlich", "ein bisschen freundlich"],
+      "correctAnswer": "nicht freundlich",
+      "explanation": "'un-' kehrt die Bedeutung um: 'un-' + freundlich = nicht freundlich. [English: 'un-' negates meaning.]",
+      "hints": ["'un-' macht das Gegenteil."]
+    },
+    {
+      "id": "german-l8-q9",
+      "topic": "Wortfamilie vs. Synonym",
+      "type": "multiple_choice",
+      "question": "Welche Gruppe bildet eine Wortfamilie (gleicher Wortstamm)?",
+      "options": ["singen, Sänger, Gesang", "gehen, stehen, liegen"],
+      "correctAnswer": "singen, Sänger, Gesang",
+      "explanation": "Alle drei Wörter kommen von 'sing' / 'sang' — gleicher Stamm. Die andere Gruppe sind nur unterschiedliche Verben. [English: Word family = same stem.]",
+      "hints": ["Gleicher Wortstamm — nicht gleiche Bedeutung."]
+    },
+    {
+      "id": "german-l8-q10",
+      "topic": "Kompositum bilden",
+      "type": "text_input",
+      "question": "Bilde ein Wort aus 'Kinder' und 'Garten'. Schreibe das Wort:",
+      "correctAnswer": "Kindergarten",
+      "explanation": "Zusammengesetzes Wort: Kindergarten. [English: Compound: Kindergarten.]",
+      "hints": ["Zusammen."]
+    }
+  ]
+}

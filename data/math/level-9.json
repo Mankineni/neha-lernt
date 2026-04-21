@@ -1,0 +1,103 @@
+{
+  "level": 9,
+  "subject": "math",
+  "title": "Mehrschrittige Textaufgaben",
+  "description": "Experte — Alltagsaufgaben mit mehreren Schritten kombinieren.",
+  "questions": [
+    {
+      "id": "math-l9-q1",
+      "topic": "Einkauf kombiniert",
+      "type": "multiple_choice",
+      "question": "Paul kauft 3 Hefte für je 1,50 € und 2 Stifte für je 2 €. Wie viel zahlt er insgesamt?",
+      "options": ["6,50 €", "7,50 €", "8,50 €", "9 €"],
+      "correctAnswer": "8,50 €",
+      "explanation": "Hefte: 3 · 1,50 = 4,50 €. Stifte: 2 · 2 = 4 €. Zusammen: 4,50 + 4 = 8,50 €. [English: Compute each group, then sum.]",
+      "hints": ["Rechne Hefte und Stifte getrennt."]
+    },
+    {
+      "id": "math-l9-q2",
+      "topic": "Verteilen",
+      "type": "number_input",
+      "question": "72 Kinder sollen auf 8 Busse gleichmäßig verteilt werden. Wie viele Kinder sitzen in jedem Bus?",
+      "correctAnswer": "9",
+      "explanation": "72 : 8 = 9. Jeder Bus nimmt 9 Kinder. [English: Even split.]",
+      "hints": ["Gesamt durch Anzahl."]
+    },
+    {
+      "id": "math-l9-q3",
+      "topic": "Geschwindigkeit",
+      "type": "number_input",
+      "question": "Ein Zug fährt gleichmäßig 90 km pro Stunde. Wie viele Kilometer legt er in 3 Stunden zurück?",
+      "correctAnswer": "270",
+      "explanation": "Strecke = Geschwindigkeit · Zeit = 90 · 3 = 270 km. [English: Speed × time = distance.]",
+      "hints": ["km/h mal Stunden."]
+    },
+    {
+      "id": "math-l9-q4",
+      "topic": "kgV",
+      "type": "multiple_choice",
+      "question": "Was ist die kleinste Zahl, die sowohl durch 4 als auch durch 6 teilbar ist?",
+      "options": ["8", "10", "12", "24"],
+      "correctAnswer": "12",
+      "explanation": "Vielfache von 4: 4, 8, 12, … Vielfache von 6: 6, 12, … Erste gemeinsame Zahl: 12. [English: LCM(4,6) = 12.]",
+      "hints": ["Schreibe die Vielfachen beider Zahlen auf."]
+    },
+    {
+      "id": "math-l9-q5",
+      "topic": "Bruchteil",
+      "type": "multiple_choice",
+      "question": "Eine Torte wird in 8 gleiche Stücke geschnitten. 3 Stücke werden gegessen. Welcher Anteil der Torte bleibt?",
+      "options": ["3/8", "5/8", "1/2", "7/8"],
+      "correctAnswer": "5/8",
+      "explanation": "8 − 3 = 5 Stücke übrig. Also 5/8. [English: 5 out of 8 remain.]",
+      "hints": ["Gesamt minus Gegessen."]
+    },
+    {
+      "id": "math-l9-q6",
+      "topic": "Vorräte",
+      "type": "number_input",
+      "question": "Eine Packung hat 45 Kekse. Jessi isst jeden Tag 5 Stück. Wie viele Tage reicht die Packung?",
+      "correctAnswer": "9",
+      "explanation": "45 : 5 = 9 Tage. [English: Total ÷ daily.]",
+      "hints": ["Gesamtmenge durch tägliche Menge."]
+    },
+    {
+      "id": "math-l9-q7",
+      "topic": "Teilbarkeit",
+      "type": "multiple_choice",
+      "question": "Ist 252 durch 3 teilbar?",
+      "options": ["Ja", "Nein"],
+      "correctAnswer": "Ja",
+      "explanation": "Regel: durch 3 teilbar, wenn die Quersumme durch 3 teilbar ist. 2+5+2 = 9. 9 : 3 = 3. Also ja. [English: Digit sum divisible by 3.]",
+      "hints": ["Quersumme bilden."]
+    },
+    {
+      "id": "math-l9-q8",
+      "topic": "Aufteilen",
+      "type": "multiple_choice",
+      "question": "Drei gleich lange Stöcke haben zusammen 1,20 m. Wie lang ist ein Stock?",
+      "options": ["30 cm", "40 cm", "50 cm", "60 cm"],
+      "correctAnswer": "40 cm",
+      "explanation": "1,20 m = 120 cm. 120 : 3 = 40 cm. [English: Total ÷ number = each.]",
+      "hints": ["Erst in cm umwandeln."]
+    },
+    {
+      "id": "math-l9-q9",
+      "topic": "Rechteck rückwärts",
+      "type": "number_input",
+      "question": "Ein Rechteck hat eine Fläche von 48 m² und ist 6 m breit. Wie lang ist es in m?",
+      "correctAnswer": "8",
+      "explanation": "Länge = Fläche : Breite = 48 : 6 = 8 m. [English: Area ÷ width = length.]",
+      "hints": ["Fläche geteilt durch Breite."]
+    },
+    {
+      "id": "math-l9-q10",
+      "topic": "Mehrschritt",
+      "type": "number_input",
+      "question": "Ein Sammelalbum hat 240 Seiten. Auf jeder Seite sind 6 Bilder. Wie viele Bilder sind das insgesamt?",
+      "correctAnswer": "1440",
+      "explanation": "240 · 6 = 1440 Bilder. [English: Pages × pictures per page.]",
+      "hints": ["Seiten mal Bilder pro Seite."]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "level": 5,
+  "subject": "math",
+  "title": "Größen — Längen, Gewichte, Zeit, Hohlmaße",
+  "description": "Fortgeschritten — Einheiten sicher umrechnen.",
+  "questions": [
+    {
+      "id": "math-l5-q1",
+      "topic": "Längen umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Zentimeter sind 3 Meter?",
+      "correctAnswer": "300",
+      "explanation": "1 m = 100 cm. Also 3 m = 3 · 100 = 300 cm. [English: 1 m = 100 cm; multiply.]",
+      "hints": ["1 m = 100 cm."]
+    },
+    {
+      "id": "math-l5-q2",
+      "topic": "Gewicht umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Kilogramm sind 2500 Gramm? Gib die Antwort als Dezimalzahl.",
+      "correctAnswer": "2,5",
+      "explanation": "1 kg = 1000 g. 2500 : 1000 = 2,5 kg. [English: Divide grams by 1000.]",
+      "hints": ["1 kg = 1000 g."]
+    },
+    {
+      "id": "math-l5-q3",
+      "topic": "Längen umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Meter sind 5 km?",
+      "correctAnswer": "5000",
+      "explanation": "1 km = 1000 m. 5 · 1000 = 5000 m. [English: 1 km = 1000 m.]",
+      "hints": ["1 km = 1000 m."]
+    },
+    {
+      "id": "math-l5-q4",
+      "topic": "Hohlmaße",
+      "type": "multiple_choice",
+      "question": "Wie viele Milliliter sind 4 Liter?",
+      "options": ["40", "400", "4000", "40000"],
+      "correctAnswer": "4000",
+      "explanation": "1 l = 1000 ml. Also 4 l = 4000 ml. [English: 1 l = 1000 ml.]",
+      "hints": ["Ein Liter hat 1000 ml."]
+    },
+    {
+      "id": "math-l5-q5",
+      "topic": "Zeit umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Stunden sind 120 Minuten?",
+      "correctAnswer": "2",
+      "explanation": "1 h = 60 min. 120 : 60 = 2 h. [English: 1 hour = 60 minutes.]",
+      "hints": ["60 Minuten = 1 Stunde."]
+    },
+    {
+      "id": "math-l5-q6",
+      "topic": "Längen umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Meter sind 750 cm? Antwort als Dezimalzahl.",
+      "correctAnswer": "7,5",
+      "explanation": "1 m = 100 cm. 750 : 100 = 7,5 m. Komma zwei Stellen nach links. [English: cm ÷ 100.]",
+      "hints": ["Geteilt durch 100."]
+    },
+    {
+      "id": "math-l5-q7",
+      "topic": "Gewicht Sachaufgabe",
+      "type": "number_input",
+      "question": "Ein Paket wiegt 1 kg und 350 g. Wie viele Gramm sind das insgesamt?",
+      "correctAnswer": "1350",
+      "explanation": "1 kg = 1000 g. Zusammen: 1000 + 350 = 1350 g. [English: Convert kg to g and add.]",
+      "hints": ["Erst das Kilogramm in Gramm verwandeln."]
+    },
+    {
+      "id": "math-l5-q8",
+      "topic": "Zeit",
+      "type": "multiple_choice",
+      "question": "Wie viel sind 90 Minuten in Stunden und Minuten?",
+      "options": ["1 h und 20 min", "1 h und 30 min", "1 h und 45 min", "2 h"],
+      "correctAnswer": "1 h und 30 min",
+      "explanation": "60 min = 1 h. Rest: 90 − 60 = 30 min. Also 1 h und 30 min. [English: 60 min in an hour; 30 left over.]",
+      "hints": ["Eine Stunde abziehen, Rest sind die Minuten."]
+    },
+    {
+      "id": "math-l5-q9",
+      "topic": "Größen vergleichen",
+      "type": "multiple_choice",
+      "question": "Welche Länge ist die größte?",
+      "options": ["500 m", "1 km", "800 m", "0,5 km"],
+      "correctAnswer": "1 km",
+      "explanation": "1 km = 1000 m. 0,5 km = 500 m. Vergleich: 1000 m > 800 m > 500 m. [English: Convert all to m and compare.]",
+      "hints": ["Alle in Meter umrechnen."]
+    },
+    {
+      "id": "math-l5-q10",
+      "topic": "Gewicht umrechnen",
+      "type": "number_input",
+      "question": "Wie viele Gramm sind 3,5 kg?",
+      "correctAnswer": "3500",
+      "explanation": "1 kg = 1000 g. 3,5 · 1000 = 3500 g. Komma drei Stellen nach rechts. [English: kg × 1000.]",
+      "hints": ["Mal 1000."]
+    }
+  ]
+}

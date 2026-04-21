@@ -1,0 +1,103 @@
+{
+  "level": 7,
+  "subject": "math",
+  "title": "Geometrie — Umfang, Fläche, Winkel, Körper",
+  "description": "Schwer — Flächen und Körper berechnen, Winkel erkennen.",
+  "questions": [
+    {
+      "id": "math-l7-q1",
+      "topic": "Umfang Rechteck",
+      "type": "number_input",
+      "question": "Ein Rechteck ist 6 cm lang und 4 cm breit. Wie groß ist der Umfang in cm?",
+      "correctAnswer": "20",
+      "explanation": "Umfang = 2 · (Länge + Breite) = 2 · (6 + 4) = 2 · 10 = 20 cm. [English: Perimeter = 2 × (L + W).]",
+      "hints": ["Alle vier Seiten addieren."]
+    },
+    {
+      "id": "math-l7-q2",
+      "topic": "Fläche Quadrat",
+      "type": "number_input",
+      "question": "Wie groß ist der Flächeninhalt eines Quadrats mit Seitenlänge 5 cm? Antwort in cm².",
+      "correctAnswer": "25",
+      "explanation": "Quadratfläche = Seite · Seite = 5 · 5 = 25 cm². [English: Area of square = side × side.]",
+      "hints": ["Seite mal Seite."]
+    },
+    {
+      "id": "math-l7-q3",
+      "topic": "Winkelart",
+      "type": "multiple_choice",
+      "question": "Welcher Winkel ist spitz?",
+      "options": ["30°", "90°", "120°", "180°"],
+      "correctAnswer": "30°",
+      "explanation": "Spitze Winkel sind kleiner als 90°. 30° < 90° → spitz. 90° ist ein rechter Winkel. [English: Acute angle < 90°.]",
+      "hints": ["Spitz = kleiner als 90°."]
+    },
+    {
+      "id": "math-l7-q4",
+      "topic": "Körper",
+      "type": "multiple_choice",
+      "question": "Wie viele Flächen hat ein Würfel?",
+      "options": ["4", "6", "8", "12"],
+      "correctAnswer": "6",
+      "explanation": "Ein Würfel hat 6 Flächen, 12 Kanten und 8 Ecken. [English: Cube has 6 faces.]",
+      "hints": ["Oben, unten und vier Seiten."]
+    },
+    {
+      "id": "math-l7-q5",
+      "topic": "Fläche Rechteck",
+      "type": "number_input",
+      "question": "Ein Rechteck ist 8 m lang und 3 m breit. Wie groß ist die Fläche in m²?",
+      "correctAnswer": "24",
+      "explanation": "Fläche = Länge · Breite = 8 · 3 = 24 m². [English: Area = L × W.]",
+      "hints": ["Länge mal Breite."]
+    },
+    {
+      "id": "math-l7-q6",
+      "topic": "Winkelart",
+      "type": "multiple_choice",
+      "question": "Wie groß ist ein rechter Winkel?",
+      "options": ["45°", "60°", "90°", "180°"],
+      "correctAnswer": "90°",
+      "explanation": "Ein rechter Winkel hat genau 90°. Erkennbar am kleinen Quadrat im Winkelscheitel. [English: Right angle = 90°.]",
+      "hints": ["Ecke eines Blattes."]
+    },
+    {
+      "id": "math-l7-q7",
+      "topic": "Umfang Quadrat",
+      "type": "number_input",
+      "question": "Ein Quadrat hat einen Umfang von 20 cm. Wie lang ist eine Seite in cm?",
+      "correctAnswer": "5",
+      "explanation": "Ein Quadrat hat 4 gleich lange Seiten. 20 : 4 = 5 cm. [English: Perimeter ÷ 4 = side.]",
+      "hints": ["Umfang durch 4."]
+    },
+    {
+      "id": "math-l7-q8",
+      "topic": "Symmetrie",
+      "type": "multiple_choice",
+      "question": "Welche Form hat am meisten Symmetrieachsen?",
+      "options": ["Kreis", "Dreieck mit drei verschiedenen Seiten", "unregelmäßiges Fünfeck", "Pfeil"],
+      "correctAnswer": "Kreis",
+      "explanation": "Ein Kreis hat unendlich viele Symmetrieachsen — jede Linie durch den Mittelpunkt teilt ihn symmetrisch. [English: Circle has infinite lines of symmetry.]",
+      "hints": ["Wie viele Achsen gehen durch den Mittelpunkt?"]
+    },
+    {
+      "id": "math-l7-q9",
+      "topic": "Körper",
+      "type": "multiple_choice",
+      "question": "Wie viele Ecken hat ein Quader?",
+      "options": ["4", "6", "8", "12"],
+      "correctAnswer": "8",
+      "explanation": "Ein Quader (und auch ein Würfel) hat 8 Ecken. [English: Rectangular prism has 8 vertices.]",
+      "hints": ["Stelle dir den Quader vor und zähle."]
+    },
+    {
+      "id": "math-l7-q10",
+      "topic": "Umfang Quadrat",
+      "type": "number_input",
+      "question": "Wie groß ist der Umfang eines Quadrats mit Seitenlänge 7 cm?",
+      "correctAnswer": "28",
+      "explanation": "Umfang = 4 · Seite = 4 · 7 = 28 cm. [English: Perimeter = 4 × side.]",
+      "hints": ["Vier Seiten mal die Länge."]
+    }
+  ]
+}

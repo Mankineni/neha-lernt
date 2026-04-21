@@ -1,0 +1,101 @@
+{
+  "level": 4,
+  "subject": "math",
+  "title": "Schriftliche Division (einstellig)",
+  "description": "Mittel — schriftlich dividieren durch eine einstellige Zahl.",
+  "questions": [
+    {
+      "id": "math-l4-q1",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 84 : 4?",
+      "correctAnswer": "21",
+      "explanation": "Teile von links: 8:4 = 2. 4:4 = 1. Ergebnis: 21. [English: Divide each digit from the left.]",
+      "hints": ["Erst die Zehner teilen."]
+    },
+    {
+      "id": "math-l4-q2",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 96 : 3?",
+      "correctAnswer": "32",
+      "explanation": "9:3 = 3, 6:3 = 2. Ergebnis: 32. [English: Digit by digit division.]",
+      "hints": ["Direkt teilen, kein Rest."]
+    },
+    {
+      "id": "math-l4-q3",
+      "topic": "Schriftliche Division",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 72 : 6?",
+      "options": ["11", "12", "13", "14"],
+      "correctAnswer": "12",
+      "explanation": "7:6 = 1 Rest 1. Rest 1 plus nächste Stelle: 12:6 = 2. Ergebnis: 12. Probe: 12 · 6 = 72. [English: Long division; 12×6=72.]",
+      "hints": ["Rest mitnehmen."]
+    },
+    {
+      "id": "math-l4-q4",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 126 : 3?",
+      "correctAnswer": "42",
+      "explanation": "12:3 = 4. 6:3 = 2. Ergebnis: 42. Probe: 42 · 3 = 126. [English: 12÷3=4, then 6÷3=2.]",
+      "hints": ["Erst 12 teilen, dann 6."]
+    },
+    {
+      "id": "math-l4-q5",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 105 : 5?",
+      "correctAnswer": "21",
+      "explanation": "10:5 = 2. 5:5 = 1. Ergebnis: 21. [English: Divide pairs of digits.]",
+      "hints": ["Zuerst die 10 teilen."]
+    },
+    {
+      "id": "math-l4-q6",
+      "topic": "Schriftliche Division",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 84 : 7?",
+      "options": ["10", "11", "12", "13"],
+      "correctAnswer": "12",
+      "explanation": "8:7 = 1 Rest 1. 14:7 = 2. Ergebnis: 12. Probe: 12 · 7 = 84. [English: 12×7=84.]",
+      "hints": ["Rest weitertragen."]
+    },
+    {
+      "id": "math-l4-q7",
+      "topic": "Textaufgabe Division",
+      "type": "number_input",
+      "question": "Eine Tafel Schokolade hat 48 Stücke. 6 Freunde teilen sich die Tafel gleichmäßig. Wie viele Stücke bekommt jeder?",
+      "correctAnswer": "8",
+      "explanation": "48 : 6 = 8. Jeder bekommt 8 Stücke. [English: Divide total by number of people.]",
+      "hints": ["Gesamt geteilt durch Anzahl."]
+    },
+    {
+      "id": "math-l4-q8",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 248 : 4?",
+      "correctAnswer": "62",
+      "explanation": "24:4 = 6. 8:4 = 2. Ergebnis: 62. Probe: 62 · 4 = 248. [English: 24÷4=6 then 8÷4=2.]",
+      "hints": ["Hunderter zusammen mit Zehnern teilen: 24."]
+    },
+    {
+      "id": "math-l4-q9",
+      "topic": "Schriftliche Division",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 132 : 4?",
+      "options": ["28", "32", "33", "36"],
+      "correctAnswer": "33",
+      "explanation": "13:4 = 3 Rest 1. 12:4 = 3. Ergebnis: 33. Probe: 33 · 4 = 132. [English: Long division with remainder carried.]",
+      "hints": ["Rest 1 beim ersten Schritt."]
+    },
+    {
+      "id": "math-l4-q10",
+      "topic": "Schriftliche Division",
+      "type": "number_input",
+      "question": "Wie viel ist 175 : 5?",
+      "correctAnswer": "35",
+      "explanation": "17:5 = 3 Rest 2. 25:5 = 5. Ergebnis: 35. Probe: 35 · 5 = 175. [English: Divide step by step.]",
+      "hints": ["Rest 2 mitnehmen."]
+    }
+  ]
+}

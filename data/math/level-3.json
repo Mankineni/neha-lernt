@@ -1,0 +1,101 @@
+{
+  "level": 3,
+  "subject": "math",
+  "title": "Schriftliche Multiplikation (einstellig)",
+  "description": "Mittel — mehrstellige Zahl mal einstelliger Faktor schriftlich.",
+  "questions": [
+    {
+      "id": "math-l3-q1",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 14 · 3?",
+      "correctAnswer": "42",
+      "explanation": "Schriftlich: 3·4=12 (2, Übertrag 1). 3·1+1=4. Ergebnis: 42. [English: Multiply each digit from right, add carry.]",
+      "hints": ["Rechts anfangen: 3·4."]
+    },
+    {
+      "id": "math-l3-q2",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 27 · 4?",
+      "correctAnswer": "108",
+      "explanation": "4·7=28 (8, Übertrag 2). 4·2+2=10. Ergebnis: 108. [English: 4×7=28, carry 2; 4×2+2=10.]",
+      "hints": ["Übertrag nicht vergessen."]
+    },
+    {
+      "id": "math-l3-q3",
+      "topic": "Schriftliche Multiplikation",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 56 · 6?",
+      "options": ["302", "306", "336", "366"],
+      "correctAnswer": "336",
+      "explanation": "6·6=36 (6, Übertrag 3). 6·5+3=33. Ergebnis: 336. [English: Column multiplication.]",
+      "hints": ["Einer zuerst, dann Zehner."]
+    },
+    {
+      "id": "math-l3-q4",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 123 · 4?",
+      "correctAnswer": "492",
+      "explanation": "4·3=12 (2, Ü 1). 4·2+1=9. 4·1=4. Ergebnis: 492. [English: Multiply digit by digit from right.]",
+      "hints": ["Drei Stellen nacheinander."]
+    },
+    {
+      "id": "math-l3-q5",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 208 · 5?",
+      "correctAnswer": "1040",
+      "explanation": "5·8=40 (0, Ü 4). 5·0+4=4. 5·2=10. Ergebnis: 1040. Bei 0 in der Mitte einfach weitermachen. [English: Column multiplication; zero middle digit.]",
+      "hints": ["0 · 5 = 0, Übertrag beachten."]
+    },
+    {
+      "id": "math-l3-q6",
+      "topic": "Schriftliche Multiplikation",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 89 · 7?",
+      "options": ["563", "623", "629", "649"],
+      "correctAnswer": "623",
+      "explanation": "7·9=63 (3, Ü 6). 7·8+6=62. Ergebnis: 623. [English: 7×9=63 carry 6.]",
+      "hints": ["Großer Übertrag: 6."]
+    },
+    {
+      "id": "math-l3-q7",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 345 · 2?",
+      "correctAnswer": "690",
+      "explanation": "2·5=10 (0, Ü 1). 2·4+1=9. 2·3=6. Ergebnis: 690. [English: Column multiplication.]",
+      "hints": ["Übertrag bei den Einern."]
+    },
+    {
+      "id": "math-l3-q8",
+      "topic": "Textaufgabe Multiplikation",
+      "type": "multiple_choice",
+      "question": "Eine Klasse sammelt in 8 Tagen je 15 € Spenden. Wie viel Geld ist das insgesamt?",
+      "options": ["100 €", "115 €", "120 €", "150 €"],
+      "correctAnswer": "120 €",
+      "explanation": "8 · 15 = 120 €. Tipp: 8 · 15 = 8 · 10 + 8 · 5 = 80 + 40 = 120. [English: 8 × 15 = 120.]",
+      "hints": ["Zerlege 15 in 10 und 5."]
+    },
+    {
+      "id": "math-l3-q9",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 624 · 3?",
+      "correctAnswer": "1872",
+      "explanation": "3·4=12 (2, Ü 1). 3·2+1=7. 3·6=18. Ergebnis: 1872. [English: Column multiplication.]",
+      "hints": ["Drei Stellen, ein Übertrag."]
+    },
+    {
+      "id": "math-l3-q10",
+      "topic": "Schriftliche Multiplikation",
+      "type": "number_input",
+      "question": "Wie viel ist 47 · 9?",
+      "correctAnswer": "423",
+      "explanation": "9·7=63 (3, Ü 6). 9·4+6=42. Ergebnis: 423. [English: 9×7=63 carry 6.]",
+      "hints": ["Tipp: 47 · 10 − 47 = 470 − 47 = 423."]
+    }
+  ]
+}

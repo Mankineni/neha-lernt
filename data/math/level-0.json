@@ -1,0 +1,100 @@
+{
+  "level": 0,
+  "subject": "math",
+  "title": "Einsteiger — Wiederholung Klasse 3",
+  "description": "Grundrechenarten bis 100, kleines Einmaleins.",
+  "questions": [
+    {
+      "id": "math-l0-q1",
+      "topic": "Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 45 + 38?",
+      "correctAnswer": "83",
+      "explanation": "Rechne in Schritten: 45 + 30 = 75, dann 75 + 8 = 83. [English: Split 38 into 30 + 8.]",
+      "hints": ["Zerlege 38 in 30 und 8."]
+    },
+    {
+      "id": "math-l0-q2",
+      "topic": "Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 92 − 47?",
+      "correctAnswer": "45",
+      "explanation": "Rechne in Schritten: 92 − 40 = 52, dann 52 − 7 = 45. [English: Subtract tens first, then ones.]",
+      "hints": ["Erst die Zehner, dann die Einer."]
+    },
+    {
+      "id": "math-l0-q3",
+      "topic": "Einmaleins",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 6 · 7?",
+      "options": ["36", "42", "48", "54"],
+      "correctAnswer": "42",
+      "explanation": "Das 6er-Einmaleins: 6 · 7 = 42. Tipp: 6 · 7 = 6 · 6 + 6 = 36 + 6 = 42. [English: Basic multiplication fact.]",
+      "hints": ["Denke an das 6er-Einmaleins."]
+    },
+    {
+      "id": "math-l0-q4",
+      "topic": "Division",
+      "type": "number_input",
+      "question": "Wie viel ist 24 : 4?",
+      "correctAnswer": "6",
+      "explanation": "4 · 6 = 24, also 24 : 4 = 6. [English: 4 × 6 = 24, so ÷ gives 6.]",
+      "hints": ["Welche Zahl mal 4 ergibt 24?"]
+    },
+    {
+      "id": "math-l0-q5",
+      "topic": "Textaufgabe",
+      "type": "number_input",
+      "question": "Sophia hat 30 €. Sie kauft ein Buch für 12 €. Wie viele Euro bleiben ihr?",
+      "correctAnswer": "18",
+      "explanation": "30 − 12 = 18. Sophia hat noch 18 € übrig. [English: Subtract to find what's left.]",
+      "hints": ["Ziehe den Buchpreis ab."]
+    },
+    {
+      "id": "math-l0-q6",
+      "topic": "Einmaleins",
+      "type": "number_input",
+      "question": "Wie viel ist 3 · 8?",
+      "correctAnswer": "24",
+      "explanation": "Das 3er-Einmaleins: 3 · 8 = 24. Tipp: 3 · 8 = 3 · 4 + 3 · 4 = 12 + 12 = 24. [English: Basic multiplication.]",
+      "hints": ["3er-Einmaleins."]
+    },
+    {
+      "id": "math-l0-q7",
+      "topic": "Ergänzungsaufgabe",
+      "type": "number_input",
+      "question": "Welche Zahl fehlt? 17 + ___ = 25",
+      "correctAnswer": "8",
+      "explanation": "Rechne 25 − 17 = 8. Probe: 17 + 8 = 25. [English: Subtract to find the missing addend.]",
+      "hints": ["Rückwärts: 25 − 17."]
+    },
+    {
+      "id": "math-l0-q8",
+      "topic": "Einmaleins",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 5 · 9?",
+      "options": ["40", "45", "50", "54"],
+      "correctAnswer": "45",
+      "explanation": "Das 5er-Einmaleins: 5 · 9 = 45. Tipp: zähle in 5er-Schritten oder rechne 5 · 10 − 5 = 50 − 5 = 45. [English: Count by 5s.]",
+      "hints": ["5er-Reihe."]
+    },
+    {
+      "id": "math-l0-q9",
+      "topic": "Subtraktion",
+      "type": "number_input",
+      "question": "Wie viel ist 100 − 47?",
+      "correctAnswer": "53",
+      "explanation": "Zerlege: 100 − 40 = 60, dann 60 − 7 = 53. [English: Subtract in two steps.]",
+      "hints": ["Erst die Zehner abziehen."]
+    },
+    {
+      "id": "math-l0-q10",
+      "topic": "Addition",
+      "type": "number_input",
+      "question": "Wie viel ist 56 + 25?",
+      "correctAnswer": "81",
+      "explanation": "Rechne 56 + 20 = 76, dann 76 + 5 = 81. [English: Add tens first, then ones.]",
+      "hints": ["Zerlege 25 in 20 und 5."]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "level": 10,
+  "subject": "german",
+  "title": "Vorschau Klasse 5 — Dativ und Satzglieder vertieft",
+  "description": "Experte — mit dem Dativ rechnen und Satzbau üben.",
+  "questions": [
+    {
+      "id": "german-l10-q1",
+      "topic": "Dativ maskulin",
+      "type": "multiple_choice",
+      "question": "Ergänze im Dativ: 'Ich gebe ___ Mann das Buch.' (bestimmter Artikel, maskulin)",
+      "options": ["der", "den", "dem", "des"],
+      "correctAnswer": "dem",
+      "explanation": "Maskulinum Dativ: aus 'der' wird 'dem'. [English: Masculine dative = dem.]",
+      "hints": ["dem Mann."]
+    },
+    {
+      "id": "german-l10-q2",
+      "topic": "Dativ feminin",
+      "type": "multiple_choice",
+      "question": "Ergänze im Dativ: 'Wir helfen ___ Frau.' (bestimmter Artikel, feminin)",
+      "options": ["die", "der", "den", "dem"],
+      "correctAnswer": "der",
+      "explanation": "Feminin Dativ: aus 'die' wird 'der'. [English: Feminine dative = der.]",
+      "hints": ["der Frau."]
+    },
+    {
+      "id": "german-l10-q3",
+      "topic": "Verben mit Dativ",
+      "type": "multiple_choice",
+      "question": "Welchen Fall verlangt das Verb 'helfen'?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Dativ",
+      "explanation": "'helfen' steht immer mit Dativ: Ich helfe dem Mann. [English: 'helfen' requires dative.]",
+      "hints": ["helfen + Dativ."]
+    },
+    {
+      "id": "german-l10-q4",
+      "topic": "Fall im Satz",
+      "type": "multiple_choice",
+      "question": "In welchem Fall steht 'den Schülern' im Satz 'Der Lehrer erklärt den Schülern die Aufgabe'?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Dativ",
+      "explanation": "'Wem erklärt er?' → den Schülern → Dativ Plural. [English: Indirect object (plural) = dative.]",
+      "hints": ["Frage 'wem erklärt er?'"]
+    },
+    {
+      "id": "german-l10-q5",
+      "topic": "Dativ Artikel",
+      "type": "text_input",
+      "question": "Ergänze nur den bestimmten Artikel: 'Ich schenke ___ Bruder ein Buch.' (maskulin, Dativ)",
+      "correctAnswer": "dem",
+      "explanation": "Maskulinum Dativ → dem. Ich schenke dem Bruder ein Buch. [English: dem Bruder = to my brother.]",
+      "hints": ["Maskulinum Dativ = dem."]
+    },
+    {
+      "id": "german-l10-q6",
+      "topic": "Subjekt nicht am Anfang",
+      "type": "multiple_choice",
+      "question": "Welcher Teil ist das Subjekt? — 'Den Ball wirft der Junge.'",
+      "options": ["Den Ball", "wirft", "der Junge"],
+      "correctAnswer": "der Junge",
+      "explanation": "Das Subjekt steht im Nominativ: 'der Junge'. 'Den Ball' ist Akkusativobjekt, auch wenn es vorne steht. [English: Subject = nominative, 'der Junge'.]",
+      "hints": ["Wer wirft? (Nominativ)"]
+    },
+    {
+      "id": "german-l10-q7",
+      "topic": "Satzstellung",
+      "type": "multiple_choice",
+      "question": "Welche Satzstellung ist im deutschen Hauptsatz typisch?",
+      "options": [
+        "Subjekt – Verb – Objekt",
+        "Verb – Subjekt – Objekt",
+        "Subjekt – Objekt – Verb"
+      ],
+      "correctAnswer": "Subjekt – Verb – Objekt",
+      "explanation": "Im Hauptsatz steht das Verb an 2. Stelle. Normal: Subjekt – Verb – Objekt. [English: Standard order S-V-O.]",
+      "hints": ["Das Verb steht an 2. Stelle."]
+    },
+    {
+      "id": "german-l10-q8",
+      "topic": "Perfekt Hilfsverb",
+      "type": "multiple_choice",
+      "question": "Mit welchem Hilfsverb bildet man das Perfekt von 'schwimmen'?",
+      "options": ["haben", "sein", "beide möglich"],
+      "correctAnswer": "beide möglich",
+      "explanation": "Bei 'schwimmen' gehen beide: 'Ich habe geschwommen' (Tätigkeit) oder 'Ich bin geschwommen' (Ortsveränderung). [English: 'schwimmen' accepts both.]",
+      "hints": ["Sowohl haben als auch sein geht."]
+    },
+    {
+      "id": "german-l10-q9",
+      "topic": "Akkusativ Plural",
+      "type": "multiple_choice",
+      "question": "Ergänze im Akkusativ Plural: 'Ich sehe ___ Kinder.' (bestimmter Artikel)",
+      "options": ["der", "den", "die", "dem"],
+      "correctAnswer": "die",
+      "explanation": "Im Plural steht 'die' sowohl im Nominativ als auch im Akkusativ. [English: Plural 'die' (Nom + Akk).]",
+      "hints": ["Plural = die."]
+    },
+    {
+      "id": "german-l10-q10",
+      "topic": "Grammatik Satzbau",
+      "type": "multiple_choice",
+      "question": "Welcher Satz ist grammatisch richtig?",
+      "options": [
+        "Ich gebe der Frau den Apfel.",
+        "Ich gebe die Frau den Apfel.",
+        "Ich gebe die Frau der Apfel."
+      ],
+      "correctAnswer": "Ich gebe der Frau den Apfel.",
+      "explanation": "'geben' hat Dativ (Empfänger) + Akkusativ (Gabe). 'der Frau' = Dativ, 'den Apfel' = Akkusativ. [English: Dative recipient + accusative object.]",
+      "hints": ["Dativ + Akkusativ."]
+    }
+  ]
+}

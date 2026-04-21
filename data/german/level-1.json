@@ -1,0 +1,105 @@
+{
+  "level": 1,
+  "subject": "german",
+  "title": "Artikel und Einzahl / Mehrzahl",
+  "description": "Leicht — bestimmte Artikel der/die/das und die Mehrzahl.",
+  "questions": [
+    {
+      "id": "german-l1-q1",
+      "topic": "Artikel maskulin",
+      "type": "multiple_choice",
+      "question": "Welcher Artikel passt? — '___ Apfel ist rot.'",
+      "options": ["Der", "Die", "Das"],
+      "correctAnswer": "Der",
+      "explanation": "'Apfel' ist männlich (Maskulinum): der Apfel. [English: 'Apfel' is masculine → der.]",
+      "hints": ["Apfel ist männlich."]
+    },
+    {
+      "id": "german-l1-q2",
+      "topic": "Artikel feminin",
+      "type": "multiple_choice",
+      "question": "Welcher Artikel passt? — '___ Blume blüht.'",
+      "options": ["Der", "Die", "Das"],
+      "correctAnswer": "Die",
+      "explanation": "'Blume' ist weiblich (Femininum): die Blume. [English: 'Blume' is feminine → die.]",
+      "hints": ["Blume ist weiblich."]
+    },
+    {
+      "id": "german-l1-q3",
+      "topic": "Artikel neutrum",
+      "type": "multiple_choice",
+      "question": "Welcher Artikel passt? — '___ Kind spielt.'",
+      "options": ["Der", "Die", "Das"],
+      "correctAnswer": "Das",
+      "explanation": "'Kind' ist sächlich (Neutrum): das Kind. [English: 'Kind' is neuter → das.]",
+      "hints": ["Kind ist sächlich."]
+    },
+    {
+      "id": "german-l1-q4",
+      "topic": "Mehrzahl",
+      "type": "text_input",
+      "question": "Wie lautet die Mehrzahl von 'Haus'?",
+      "correctAnswer": "Häuser",
+      "explanation": "Plural: Haus → Häuser (mit Umlaut und -er). [English: Haus → Häuser.]",
+      "hints": ["Mit Umlaut und Endung -er."]
+    },
+    {
+      "id": "german-l1-q5",
+      "topic": "Mehrzahl",
+      "type": "multiple_choice",
+      "question": "Wie lautet die Mehrzahl von 'Buch'?",
+      "options": ["Buchen", "Bücher", "Buchs", "Buche"],
+      "correctAnswer": "Bücher",
+      "explanation": "Plural: Buch → Bücher (mit Umlaut und -er). [English: Buch → Bücher.]",
+      "hints": ["Mit Umlaut."]
+    },
+    {
+      "id": "german-l1-q6",
+      "topic": "Artikel bestimmen",
+      "type": "multiple_choice",
+      "question": "Welcher Artikel gehört zu 'Schule'?",
+      "options": ["der", "die", "das"],
+      "correctAnswer": "die",
+      "explanation": "Schule ist feminin: die Schule. [English: 'Schule' is feminine.]",
+      "hints": ["Schule ist weiblich."]
+    },
+    {
+      "id": "german-l1-q7",
+      "topic": "Mehrzahl",
+      "type": "text_input",
+      "question": "Wie lautet die Mehrzahl von 'Kind'?",
+      "correctAnswer": "Kinder",
+      "explanation": "Plural: Kind → Kinder (mit Endung -er). [English: Kind → Kinder.]",
+      "hints": ["Endung -er."]
+    },
+    {
+      "id": "german-l1-q8",
+      "topic": "Plural erkennen",
+      "type": "multiple_choice",
+      "question": "Welche Form steht im Plural?",
+      "options": ["der Hund", "die Hunde", "das Hund", "den Hund"],
+      "correctAnswer": "die Hunde",
+      "explanation": "Im Plural steht immer 'die'. 'die Hunde' = mehrere Hunde. [English: Plural article always 'die'.]",
+      "hints": ["Plural hat den Artikel 'die'."]
+    },
+    {
+      "id": "german-l1-q9",
+      "topic": "Artikel maskulin",
+      "type": "multiple_choice",
+      "question": "Welcher Artikel passt? — '___ Tisch steht im Zimmer.'",
+      "options": ["Der", "Die", "Das"],
+      "correctAnswer": "Der",
+      "explanation": "Tisch ist maskulin: der Tisch. [English: 'Tisch' is masculine.]",
+      "hints": ["Tisch ist männlich."]
+    },
+    {
+      "id": "german-l1-q10",
+      "topic": "Mehrzahl",
+      "type": "text_input",
+      "question": "Wie lautet die Mehrzahl von 'Auto'?",
+      "correctAnswer": "Autos",
+      "explanation": "Auto → Autos (einfach Endung -s). [English: Auto → Autos.]",
+      "hints": ["Endung -s."]
+    }
+  ]
+}

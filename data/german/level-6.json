@@ -1,0 +1,108 @@
+{
+  "level": 6,
+  "subject": "german",
+  "title": "Die vier Fälle — Einführung",
+  "description": "Fortgeschritten — Nominativ, Akkusativ, Dativ und Genitiv kennenlernen.",
+  "questions": [
+    {
+      "id": "german-l6-q1",
+      "topic": "Frage Nominativ",
+      "type": "multiple_choice",
+      "question": "Welches Fragewort gehört zum Nominativ (1. Fall)?",
+      "options": ["Wer oder was?", "Wessen?", "Wem?", "Wen oder was?"],
+      "correctAnswer": "Wer oder was?",
+      "explanation": "Der Nominativ antwortet auf 'Wer oder was?' und steht beim Subjekt. [English: Nominative = who/what.]",
+      "hints": ["Erste Fall = Subjekt."]
+    },
+    {
+      "id": "german-l6-q2",
+      "topic": "Frage Akkusativ",
+      "type": "multiple_choice",
+      "question": "Welches Fragewort gehört zum Akkusativ (4. Fall)?",
+      "options": ["Wer oder was?", "Wessen?", "Wem?", "Wen oder was?"],
+      "correctAnswer": "Wen oder was?",
+      "explanation": "Der Akkusativ antwortet auf 'Wen oder was?' und zeigt das Ziel der Handlung. [English: Accusative = whom/what.]",
+      "hints": ["4. Fall fragt nach dem Objekt der Handlung."]
+    },
+    {
+      "id": "german-l6-q3",
+      "topic": "Nominativ finden",
+      "type": "multiple_choice",
+      "question": "Welcher Satzteil steht im Nominativ? — 'Der Hund bellt.'",
+      "options": ["Der Hund", "bellt", "kein Nominativ"],
+      "correctAnswer": "Der Hund",
+      "explanation": "Das Subjekt steht im Nominativ: 'Der Hund'. [English: Subject = nominative.]",
+      "hints": ["Wer bellt?"]
+    },
+    {
+      "id": "german-l6-q4",
+      "topic": "Akkusativ maskulin",
+      "type": "multiple_choice",
+      "question": "Ergänze im Akkusativ: 'Ich sehe ___ Hund.' (bestimmter Artikel, maskulin)",
+      "options": ["der", "die", "den", "dem"],
+      "correctAnswer": "den",
+      "explanation": "Maskulinum im Akkusativ: aus 'der' wird 'den'. [English: der → den in accusative.]",
+      "hints": ["Maskulinum ändert sich im Akkusativ."]
+    },
+    {
+      "id": "german-l6-q5",
+      "topic": "Fall bestimmen",
+      "type": "multiple_choice",
+      "question": "In welchem Fall steht 'den Mann' im Satz 'Ich sehe den Mann'?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Akkusativ",
+      "explanation": "Frage 'Wen sehe ich?' → den Mann → Akkusativ. [English: Direct object = accusative.]",
+      "hints": ["Frage 'wen oder was?'"]
+    },
+    {
+      "id": "german-l6-q6",
+      "topic": "Frage Dativ",
+      "type": "multiple_choice",
+      "question": "Welches Fragewort gehört zum Dativ (3. Fall)?",
+      "options": ["Wer?", "Wem?", "Wen?", "Wessen?"],
+      "correctAnswer": "Wem?",
+      "explanation": "Der Dativ antwortet auf 'Wem?'. [English: Dative = to whom.]",
+      "hints": ["Dritter Fall."]
+    },
+    {
+      "id": "german-l6-q7",
+      "topic": "Dativ bestimmen",
+      "type": "multiple_choice",
+      "question": "Welcher Fall ist 'dem Kind' im Satz 'Ich gebe dem Kind einen Apfel'?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Dativ",
+      "explanation": "Frage 'Wem gebe ich?' → dem Kind → Dativ. [English: Indirect object = dative.]",
+      "hints": ["Indirektes Objekt = Dativ."]
+    },
+    {
+      "id": "german-l6-q8",
+      "topic": "Nominativ feminin",
+      "type": "multiple_choice",
+      "question": "Ergänze im Nominativ: '___ Katze schläft.' (bestimmter Artikel, feminin)",
+      "options": ["Der", "Die", "Das"],
+      "correctAnswer": "Die",
+      "explanation": "Feminin im Nominativ: 'die Katze'. [English: Feminine nominative = die.]",
+      "hints": ["Katze ist feminin."]
+    },
+    {
+      "id": "german-l6-q9",
+      "topic": "Fall benennen",
+      "type": "multiple_choice",
+      "question": "Wie heißt der 2. Fall?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Genitiv",
+      "explanation": "Der 2. Fall heißt Genitiv und fragt 'Wessen?'. [English: 2nd case = genitive.]",
+      "hints": ["Besitzfall."]
+    },
+    {
+      "id": "german-l6-q10",
+      "topic": "Genitiv bestimmen",
+      "type": "multiple_choice",
+      "question": "Welcher Fall ist 'der Mutter' im Satz 'Das ist das Auto der Mutter'?",
+      "options": ["Nominativ", "Genitiv", "Dativ", "Akkusativ"],
+      "correctAnswer": "Genitiv",
+      "explanation": "Frage 'Wessen Auto?' → der Mutter → Genitiv. [English: Possessive = genitive.]",
+      "hints": ["Wessen? Besitz."]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "level": 5,
+  "subject": "german",
+  "title": "Rechtschreibung — Doppelkonsonanten, ie, Dehnung",
+  "description": "Fortgeschritten — die wichtigsten Rechtschreibregeln in Klasse 4.",
+  "questions": [
+    {
+      "id": "german-l5-q1",
+      "topic": "Einfacher Konsonant",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig?",
+      "options": ["Haus", "Hauss", "Haaus"],
+      "correctAnswer": "Haus",
+      "explanation": "Nach dem Diphthong 'au' folgt einfaches s: Haus. [English: Single 's' after diphthong.]",
+      "hints": ["Kein doppelter Buchstabe nach au."]
+    },
+    {
+      "id": "german-l5-q2",
+      "topic": "Doppelkonsonant",
+      "type": "multiple_choice",
+      "question": "Welches Wort ist richtig geschrieben?",
+      "options": ["Sonne", "Sone", "Sonnne"],
+      "correctAnswer": "Sonne",
+      "explanation": "Nach kurzem Vokal 'o' folgt Doppel-n: Sonne. [English: Short vowel → double consonant.]",
+      "hints": ["Das 'o' ist kurz."]
+    },
+    {
+      "id": "german-l5-q3",
+      "topic": "Einfacher Vokal",
+      "type": "multiple_choice",
+      "question": "Welches Wort ist richtig geschrieben?",
+      "options": ["lesen", "leesen", "lessen"],
+      "correctAnswer": "lesen",
+      "explanation": "Das 'e' in 'lesen' ist lang, aber es gibt keine besondere Schreibung. Einfach lesen. [English: Long vowel, no doubling.]",
+      "hints": ["Langes e ohne Dopplung."]
+    },
+    {
+      "id": "german-l5-q4",
+      "topic": "ie für langes i",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig?",
+      "options": ["Wise", "Wiese", "Wisse"],
+      "correctAnswer": "Wiese",
+      "explanation": "'ie' zeigt den langen i-Laut: Wiese. [English: 'ie' for long i-sound.]",
+      "hints": ["Langes i schreibt man als ie."]
+    },
+    {
+      "id": "german-l5-q5",
+      "topic": "Doppelkonsonant",
+      "type": "multiple_choice",
+      "question": "Welche Form ist richtig?",
+      "options": ["Butter", "Buter", "Butterr"],
+      "correctAnswer": "Butter",
+      "explanation": "Nach kurzem 'u' Doppel-t: Butter. [English: Short u → double t.]",
+      "hints": ["Kurzer Vokal vor -tt-."]
+    },
+    {
+      "id": "german-l5-q6",
+      "topic": "ie für langes i",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig?",
+      "options": ["hies", "hieß", "his"],
+      "correctAnswer": "hieß",
+      "explanation": "Langer i-Laut → ie. Nach langem Vokal folgt ß: hieß. [English: 'ie' + 'ß' for long vowel.]",
+      "hints": ["ie für langes i, ß nach langem Vokal."]
+    },
+    {
+      "id": "german-l5-q7",
+      "topic": "Doppel-s",
+      "type": "multiple_choice",
+      "question": "Welches Wort ist richtig?",
+      "options": ["Tasse", "Tase", "Tassse"],
+      "correctAnswer": "Tasse",
+      "explanation": "Nach kurzem 'a' Doppel-s: Tasse. [English: Short a → double s.]",
+      "hints": ["Kurzer Vokal verdoppelt den Folgebuchstaben."]
+    },
+    {
+      "id": "german-l5-q8",
+      "topic": "Doppelkonsonant",
+      "type": "multiple_choice",
+      "question": "Welche Form ist richtig?",
+      "options": ["schwimen", "schwimmen", "schwimmn"],
+      "correctAnswer": "schwimmen",
+      "explanation": "Nach kurzem 'i' Doppel-m: schwimmen. [English: Short i → double m.]",
+      "hints": ["Kurzes i → mm."]
+    },
+    {
+      "id": "german-l5-q9",
+      "topic": "Diphthong",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig?",
+      "options": ["Freund", "Freuend", "Fround"],
+      "correctAnswer": "Freund",
+      "explanation": "Standardschreibung mit 'eu' und '-nd': Freund. [English: Standard spelling.]",
+      "hints": ["'eu' ist ein Doppelvokal."]
+    },
+    {
+      "id": "german-l5-q10",
+      "topic": "Dehnungs-h",
+      "type": "multiple_choice",
+      "question": "Welche Schreibweise ist richtig für das Tier, das Milch gibt?",
+      "options": ["Kuh", "Ku", "Kuuh"],
+      "correctAnswer": "Kuh",
+      "explanation": "Dehnungs-h nach langem u: Kuh. Das 'h' wird nicht gesprochen, es zeigt nur, dass der Vokal lang ist. [English: Dehnungs-h for long u-sound.]",
+      "hints": ["Das h macht das u lang."]
+    }
+  ]
+}

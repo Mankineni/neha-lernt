@@ -1,0 +1,101 @@
+{
+  "level": 1,
+  "subject": "math",
+  "title": "Einmaleins und Division sicher",
+  "description": "Leicht — Einmaleins über die ganze Reihe, Division als Umkehrung.",
+  "questions": [
+    {
+      "id": "math-l1-q1",
+      "topic": "Einmaleins",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 7 · 8?",
+      "options": ["54", "56", "58", "64"],
+      "correctAnswer": "56",
+      "explanation": "7er-Einmaleins: 7 · 8 = 56. Tipp: 7 · 8 = 7 · 4 · 2 = 28 · 2 = 56. [English: Memorize or double from 7×4.]",
+      "hints": ["Denke an das 7er-Einmaleins."]
+    },
+    {
+      "id": "math-l1-q2",
+      "topic": "Einmaleins",
+      "type": "number_input",
+      "question": "Wie viel ist 9 · 6?",
+      "correctAnswer": "54",
+      "explanation": "9er-Trick: 9 · 6 = 10 · 6 − 6 = 60 − 6 = 54. [English: 9 × n = 10 × n − n.]",
+      "hints": ["Erst 10 · 6, dann 6 abziehen."]
+    },
+    {
+      "id": "math-l1-q3",
+      "topic": "Division",
+      "type": "number_input",
+      "question": "Wie viel ist 63 : 7?",
+      "correctAnswer": "9",
+      "explanation": "Umkehrung: 7 · 9 = 63, also 63 : 7 = 9. [English: Inverse of 7 × 9.]",
+      "hints": ["Welche Zahl mal 7 ergibt 63?"]
+    },
+    {
+      "id": "math-l1-q4",
+      "topic": "Division",
+      "type": "multiple_choice",
+      "question": "Wie viel ist 48 : 8?",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswer": "6",
+      "explanation": "8 · 6 = 48, also 48 : 8 = 6. [English: 8 × 6 = 48.]",
+      "hints": ["8 · ? = 48"]
+    },
+    {
+      "id": "math-l1-q5",
+      "topic": "Einmaleins",
+      "type": "number_input",
+      "question": "Wie viel ist 8 · 7?",
+      "correctAnswer": "56",
+      "explanation": "Reihenfolge ändert nichts: 8 · 7 = 7 · 8 = 56. [English: Multiplication is commutative.]",
+      "hints": ["8 · 7 ist dasselbe wie 7 · 8."]
+    },
+    {
+      "id": "math-l1-q6",
+      "topic": "Division",
+      "type": "number_input",
+      "question": "Wie viel ist 72 : 9?",
+      "correctAnswer": "8",
+      "explanation": "9 · 8 = 72, also 72 : 9 = 8. [English: Think of the multiplication partner.]",
+      "hints": ["9er-Reihe."]
+    },
+    {
+      "id": "math-l1-q7",
+      "topic": "Textaufgabe Multiplikation",
+      "type": "multiple_choice",
+      "question": "Lena kauft 6 Tafeln Schokolade zu je 3 €. Wie viel zahlt sie insgesamt?",
+      "options": ["12 €", "16 €", "18 €", "24 €"],
+      "correctAnswer": "18 €",
+      "explanation": "6 · 3 € = 18 €. [English: Multiply price × quantity.]",
+      "hints": ["Anzahl mal Preis."]
+    },
+    {
+      "id": "math-l1-q8",
+      "topic": "Division",
+      "type": "number_input",
+      "question": "Wie viel ist 42 : 6?",
+      "correctAnswer": "7",
+      "explanation": "6 · 7 = 42, also 42 : 6 = 7. [English: Basic division fact.]",
+      "hints": ["6 · ? = 42"]
+    },
+    {
+      "id": "math-l1-q9",
+      "topic": "Einmaleins",
+      "type": "number_input",
+      "question": "Wie viel ist 4 · 9?",
+      "correctAnswer": "36",
+      "explanation": "Das 4er-Einmaleins: 4 · 9 = 36. Tipp: 4 · 9 = 2 · 2 · 9 = 2 · 18 = 36. [English: Basic multiplication.]",
+      "hints": ["4er-Reihe."]
+    },
+    {
+      "id": "math-l1-q10",
+      "topic": "Textaufgabe Division",
+      "type": "number_input",
+      "question": "56 Bonbons werden gleichmäßig auf 8 Kinder verteilt. Wie viele Bonbons bekommt jedes Kind?",
+      "correctAnswer": "7",
+      "explanation": "56 : 8 = 7, denn 8 · 7 = 56. Jedes Kind bekommt 7 Bonbons. [English: Divide evenly.]",
+      "hints": ["Gesamtzahl durch Anzahl Kinder."]
+    }
+  ]
+}

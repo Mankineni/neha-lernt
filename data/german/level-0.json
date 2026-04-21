@@ -1,0 +1,106 @@
+{
+  "level": 0,
+  "subject": "german",
+  "title": "Wortarten — Nomen, Verb, Adjektiv",
+  "description": "Einsteiger — die drei wichtigsten Wortarten erkennen.",
+  "questions": [
+    {
+      "id": "german-l0-q1",
+      "topic": "Nomen erkennen",
+      "type": "multiple_choice",
+      "question": "Welches Wort im Satz ist ein Nomen? — 'Der Hund bellt laut.'",
+      "options": ["Der", "Hund", "bellt", "laut"],
+      "correctAnswer": "Hund",
+      "explanation": "Nomen sind Namen für Menschen, Tiere, Dinge. Sie werden großgeschrieben. 'Hund' ist ein Tier. [English: Nouns name things; capitalize.]",
+      "hints": ["Nomen schreibt man groß."]
+    },
+    {
+      "id": "german-l0-q2",
+      "topic": "Verb erkennen",
+      "type": "multiple_choice",
+      "question": "Welches Wort im Satz ist ein Verb? — 'Lisa spielt Klavier.'",
+      "options": ["Lisa", "spielt", "Klavier", "alle"],
+      "correctAnswer": "spielt",
+      "explanation": "Verben sagen, was jemand tut. 'spielt' ist eine Tätigkeit. [English: Verbs describe actions.]",
+      "hints": ["Was tut Lisa?"]
+    },
+    {
+      "id": "german-l0-q3",
+      "topic": "Adjektiv erkennen",
+      "type": "multiple_choice",
+      "question": "Welches Wort im Satz ist ein Adjektiv? — 'Das blaue Auto fährt schnell.'",
+      "options": ["Das", "blaue", "Auto", "fährt"],
+      "correctAnswer": "blaue",
+      "explanation": "Adjektive beschreiben, wie etwas ist. 'blaue' sagt, welche Farbe das Auto hat. [English: Adjectives describe nouns.]",
+      "hints": ["Welches Wort beschreibt das Auto?"]
+    },
+    {
+      "id": "german-l0-q4",
+      "topic": "Nomen erkennen",
+      "type": "multiple_choice",
+      "question": "Welches dieser Wörter ist ein Nomen?",
+      "options": ["laufen", "Baum", "schnell", "und"],
+      "correctAnswer": "Baum",
+      "explanation": "'Baum' ist ein Ding (Pflanze) → Nomen. 'laufen' ist Verb, 'schnell' Adjektiv, 'und' Bindewort. [English: Noun = thing.]",
+      "hints": ["Welches Wort schreibt man groß?"]
+    },
+    {
+      "id": "german-l0-q5",
+      "topic": "Großschreibung",
+      "type": "multiple_choice",
+      "question": "Wie schreibt man das Nomen 'haus' richtig am Satzanfang?",
+      "options": ["haus", "Haus", "HAUS"],
+      "correctAnswer": "Haus",
+      "explanation": "Nomen schreibt man immer groß. Am Satzanfang sowieso. [English: Nouns always capitalized in German.]",
+      "hints": ["Nomen groß schreiben."]
+    },
+    {
+      "id": "german-l0-q6",
+      "topic": "Verb finden",
+      "type": "text_input",
+      "question": "Finde das Verb und schreibe es: 'Oma backt einen Kuchen.'",
+      "correctAnswer": "backt",
+      "explanation": "'backt' ist die Tätigkeit von Oma → Verb. [English: 'backt' = bakes.]",
+      "hints": ["Was macht Oma?"]
+    },
+    {
+      "id": "german-l0-q7",
+      "topic": "Nicht-Nomen",
+      "type": "multiple_choice",
+      "question": "Welches dieser Wörter gehört NICHT zu den Nomen?",
+      "options": ["Tisch", "laufen", "Apfel", "Katze"],
+      "correctAnswer": "laufen",
+      "explanation": "'laufen' ist ein Verb. Die anderen sind Nomen (Dinge/Tiere). [English: 'laufen' is a verb.]",
+      "hints": ["Welches Wort beschreibt eine Tätigkeit?"]
+    },
+    {
+      "id": "german-l0-q8",
+      "topic": "Adjektiv",
+      "type": "multiple_choice",
+      "question": "Welches Adjektiv beschreibt die Temperatur?",
+      "options": ["blau", "heiß", "rund", "schnell"],
+      "correctAnswer": "heiß",
+      "explanation": "'heiß' beschreibt, wie warm etwas ist. [English: 'heiß' = hot.]",
+      "hints": ["Welches Wort passt zur Temperatur?"]
+    },
+    {
+      "id": "german-l0-q9",
+      "topic": "Nomen finden",
+      "type": "text_input",
+      "question": "Wie heißt das Tier im Satz? — 'Die Maus läuft durch den Garten.'",
+      "correctAnswer": "Maus",
+      "explanation": "Das Tier im Satz ist die Maus (ein Nomen). [English: The animal is the mouse.]",
+      "hints": ["Welches Nomen ist ein Tier?"]
+    },
+    {
+      "id": "german-l0-q10",
+      "topic": "Adjektiv einsetzen",
+      "type": "multiple_choice",
+      "question": "Welches Wort passt in die Lücke? — 'Der ___ Tag.'",
+      "options": ["sonnige", "laufen", "Fenster", "und"],
+      "correctAnswer": "sonnige",
+      "explanation": "'sonnige' ist ein Adjektiv und beschreibt den Tag. Die anderen Wortarten passen hier nicht. [English: Adjective describes 'Tag'.]",
+      "hints": ["Welches Wort beschreibt den Tag?"]
+    }
+  ]
+}
